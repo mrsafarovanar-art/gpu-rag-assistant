@@ -1,0 +1,10 @@
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+--prefer-binary
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.9.1
+matplotlib==3.11.2
+ipython==9.17.1
+ipykernel==7.3.0
+llama-cpp-python==0.3.38
+jupyterlab>=4.2,<5
