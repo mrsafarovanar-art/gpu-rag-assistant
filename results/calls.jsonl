@@ -1,0 +1,732 @@
+{"key": "773fef05e7e914f29a025bcd6f63e4b5b75ca526fd7a918194cad870861694e2", "value": "512 бит"}
+{"key": "61881d965c4da56395f650df417c21325d739b9c13b0c52c898987dc22124977", "value": "20 ГБ"}
+{"key": "13d626a0b3ed0bb3fcfe22da130bf1217823e06415bad3896e9a44e11b66a15e", "value": "16 ГБ"}
+{"key": "bd10efe834e666a2c2a45ebb21e67b8838310568217c185c28a975a6544e70a4", "value": "Нет данных"}
+{"key": "405c7256f48f58d4f88f3044d48c38cce952c2e104a1575d3e1cb505ee84a769", "value": "16 ГБ"}
+{"key": "318e6bc8add73a5abd1b988916c2797a781192dc02fd3d8751d1bed26c149da5", "value": "24 ГБ"}
+{"key": "799af4cfc155b6bbfb764efc9186824c590e2ea49837304a27628155077086ab", "value": "16 ГБ"}
+{"key": "2c98d1312c93f8208f57e27612cc5d672c2d9b7fcd645506461b3f6b78fb714d", "value": "Нет данных"}
+{"key": "bb3c26db6afefc873a808d883fa492a115089c6e9c2760b302fc75ad1e11ae69", "value": "450 Вт"}
+{"key": "a1f42614459bdceeac10d6e81fef1c2df7e35e717b8a2d4eabea0f48d02b800c", "value": "263 Вт"}
+{"key": "5208e87dd37c575b0d2143a33bf284d697d4beaa8703e12c672786d79bb40a19", "value": "304 Вт"}
+{"key": "da00e00f5eb7d96ad4636444cb1c9eeeb364761f5f9e08032768370a89b4803c", "value": "145 Вт"}
+{"key": "11c24d3f866db446bca049074653f2c48a704be346e89ac633adcebdb8c31b5d", "value": "220 Вт"}
+{"key": "5333512f9ad4ac5a3c13b861a2ceccd67e984880026b687228335fcb17376496", "value": "260 Вт"}
+{"key": "60d292325bfd2f055974c133c12013408c1bb530d0d9423d747b30e9a5260b12", "value": "360 Вт"}
+{"key": "2a447df89ec571d18a1729e5f6f3d351646c1a6aff01a3e839d96d9c5510b0f1", "value": "Нет данных"}
+{"key": "4f1ee46f643f87665c883f13798397d969b26a4a4ec8083e6469037012613f3a", "value": "Нет данных"}
+{"key": "98f0fbef2093156ff858c72d8a73c3ae1c6e506436124062bdad3ec40c1ade59", "value": "320 бит"}
+{"key": "e465c0fb55aec57b42e65736dd6d6c5359176499553a205da069fb24b4400e72", "value": "192 бит"}
+{"key": "c6e3c9dd3086c9697e71530d748e8b84fa6b3904aebdb5bc7eb5f019ca91896f", "value": "Нет данных"}
+{"key": "09b5a276931c5157e00a05236cc473f618f7933e43e838d5d72c7a3394f8f50d", "value": "128 бит"}
+{"key": "fc4ce4c4b2ca4f3e63d934eff72d3c2487f3aa50f036e236a95b0acddd6c201d", "value": "384 бит"}
+{"key": "d273ed5349552ccdedfa02c6e9f73d5fa571dd82b1b773eadc2c1b586fcf5e18", "value": "128 бит"}
+{"key": "3c7529c7d7dffbfea4ee0acd9405fbb020202a315710b63f121815d6337aadbb", "value": "512 бит"}
+{"key": "14fcff9b431501a8a6c26df8af334d1a74fc610a9f481a68c02839363c2c90ba", "value": "GDDR6X"}
+{"key": "5d76be78db6f82eaa72c15a993330d727d0d41d984a884502441f9a20f81864e", "value": "PCIe 4.0"}
+{"key": "ae034267e7ba1166b6d523885e5b122d1b1c8826188af081b7946993415c43dd", "value": "Тип видеопамяти GeForce RTX 5060 — GDDR7."}
+{"key": "a2de1a1463f02cda37f687c0bd5e9f8c77c0cab2912943fb24d896db50379b8e", "value": "Нет данных"}
+{"key": "63036d27e1e630f2f534eb81dd0227c55698432503f0073e0af8e47f4351a8b2", "value": "GDDR 5"}
+{"key": "fededd8224fea0e7074db4bd080a41dab94433d7996110572c57ddc3ac8b6669", "value": "GDDR6"}
+{"key": "b94d407d8b0e9290d93fc4f5cfd00a0072620720b81d75d2ce69352855dd77f9", "value": "Нет данных"}
+{"key": "f44aafc709c90f6a1f72e8fe70e0cc9f54999c979bc5a11f1621cc93ad078059", "value": "GDDR6"}
+{"key": "4bbff7e1f08d14f4238d1017acf6fd97aa82d79dcd9ab6eae75c0938cacace23", "value": "Нет данных"}
+{"key": "e01b22d2c430dcdccf297e5c4a1e573685fb8ab5342a4ec275018d58bfdf4051", "value": "Нет данных"}
+{"key": "82c1d1fe9dfc08710c5b89dcbb332a5ff65f864660ede2ee04c0aa1a4000586d", "value": "Нет данных"}
+{"key": "b95b0f688b063fc191282ba2e46f1ca241bdca6ee30e97ed4f01c7cf730d79fc", "value": "Да, мощность Radeon RX 7700 XT составляет 245 Вт."}
+{"key": "55571eb025e15260099c530a082192006261a18222459320ab774c5ba8aadedd", "value": "Нет данных"}
+{"key": "fc45816898abaf44de3bdb45e16a7078ba822b322363095579dc984881f6023c", "value": "Нет данных"}
+{"key": "2afbce4aeda1349ddc1afbc3c04f1bbe48d4f1155aa996ec606be7d7444532ee", "value": "Нет данных"}
+{"key": "3d5e3337fcb3cd8a84a0fb95296f5cceb92b27c1328b8db302f1a79319693a4d", "value": "Да, одинаковый объём памяти у RX 7600 и RX 7600 XT."}
+{"key": "bc5565881d78707e336a792e09436a179dbe84b29a44e9e4c3bfaa9b8a88091a", "value": "RX 9070 XT"}
+{"key": "f63648e83066b0a8136a334015d31e93f33bbd7032f6f5ee9d3afc7c807036f8", "value": "RTX 5090 имеет больше памяти, чем RTX 4090."}
+{"key": "7b1e86c2a9a62351c7752e8766ae3f235f41d01f766b0de215d5a2f72f6a4cf0", "value": "У AMD Radeon RX 7900 XT шина шире, чем у NVIDIA GeForce RTX 5080."}
+{"key": "be61d75b7c71ec235b18af8dc12caead7ee7c28869f59e307e8d45920fa1d8bd", "value": "RTX 5060 потребляет меньше ватт, чем RX 7600."}
+{"key": "f7bab9927bd8bf8c14b66309aaec29112107f8e8e640a10f7d5d4a9c783d4135", "value": "RTX 4070 Ti SUPER"}
+{"key": "7435e0b46c1876998199bf24bdddbbc802118b8c4378abaade8adb7fd8ebe97f", "value": "AMD Radeon RX 7800 XT"}
+{"key": "fb3d30f4f7859f2bc08300455910b53c32419f74c7b6bdfa5d90293a87aa20d2", "value": "RTX 5080"}
+{"key": "414aad3c3706b4de4c13d98ea1ba07f87ad3a0e9c0d01102ba0f4f2137857258", "value": "AMD Radeon RX 9070"}
+{"key": "293bc75ec448ab83ff7c4aa19adb39f3a3f8b903a6484a973763029623e61059", "value": "RTX 5050 и RTX 5060 оснащены 8 ГБ памяти."}
+{"key": "ad4455a7f2f4dcf7eda315365014f0d9cffaa93000a2d6ecf759cede997878b1", "value": "AMD Radeon RX 9070, AMD Radeon RX 7600"}
+{"key": "2ce5c7127478f7b11514bae2d3856bc8b368ee6a5645d52bc5128da186156d19", "value": "RX 7900 XTX"}
+{"key": "ba684efb1ae682a5db1ea88dd5ce2febfb900469b78d978221045fb740342be5", "value": "RTX 4090 и RTX 4080 используют GDDR6X."}
+{"key": "5eadcb9e0229281e929fd5769e3a8f04ea744fbbbdb05792034f3890f1a5943b", "value": "0"}
+{"key": "6778af2c3cdd4482fe46dbd8ab9ccd3a5a7bcdef6e96a2dd20d85e5933eb29f6", "value": "1"}
+{"key": "a4c1c71dde8758e07c8fabc5fa9ab7748ee62d5df016dec8facb4776dcdda93c", "value": "1"}
+{"key": "d3e0a0ed0f698c81ecabb51dcf97a8de7ef57580d56eaae996d34f0c88dc233b", "value": "0"}
+{"key": "5bcb4ecdccbd8ef3eba28ab5db74d64bbe6993f091d464d759c49e6c2946f906", "value": "1"}
+{"key": "16b9461b36d86021e612d733f8175cdbc57d01b727a1f5453dc3d23cfb038d06", "value": "1"}
+{"key": "4a1cfdf8f9b63ba5f3f2b12330f16a5eb9fa64db094c9b993c4262ed4ff18601", "value": "0"}
+{"key": "351bb6fdeb62e61e5a185614ca3e138436e78a85493e5574dccbf169ebb95e3d", "value": "0"}
+{"key": "0ee99848a66f7c2d2ced73b1de0e1d457d65dc49df0c109c51f1c91b04d70c74", "value": "1"}
+{"key": "eb0953e30e59ee58e53ac4c2bfbea419980dbf5e8459b500c1c045c3fcf9f222", "value": "1"}
+{"key": "83e708fa649f962f1691fb6853146c876483006f80dd5eb164d61784614493f6", "value": "1"}
+{"key": "fbb0177811db2bc5c9ea99e2bcd8769f599685466003cd469b15de39c52df449", "value": "1"}
+{"key": "cf90a6b9cd2f3692ab4ad340e3696955969338c13b309915dbdcc7171834c1dc", "value": "1"}
+{"key": "f0c401a8eda6c8a11b93817d26aa0eec6e377cd9ece27cb0ee0c4d5313fccee3", "value": "1"}
+{"key": "272e3bd64901f7dae77dbea02e8ce36928bde67934d0d1671dab704fc60ffe6e", "value": "1"}
+{"key": "daf2ec70185c427cfa53fb18f7f6b2ebbc1477b14198646641219591b97ed87d", "value": "0"}
+{"key": "f7bb38f2d750f2a0aea54c61a7a9cbf42a62d7e69dd3cbd51fed0ceed97ea08f", "value": "0"}
+{"key": "f1a5e341f09d9741bd4569f9f0f3f554da15f41d1337246491d8e276a1c83b46", "value": "1"}
+{"key": "fe357b5be0fd317dd7f87e6385451d81e64830c21f9e76892b9edc9bad30d32c", "value": "1"}
+{"key": "586c8b7d3659ee59f6d25aa4b07566b16173dc15cb86db2043a73f8142cbca79", "value": "0"}
+{"key": "4d09fdf3f71f9b4d84ea91a98dcdc5e3e7b6b944c4058241c410807db29a7bc8", "value": "1"}
+{"key": "80d48944356b1f2fb847ae09d106c24ec4757cddba0717d5f842f26b85d8ae07", "value": "1"}
+{"key": "f8e3ade6bab125e4720e2ac3fcf725186c714fcc7d2b0f32a95a061276ebedb7", "value": "1"}
+{"key": "da55b47b5774d9fd485660a9df351440867e69f600ca884c32a410e1648e90a7", "value": "1"}
+{"key": "65a02d55ea9ed91c4e365ee134533e8734ae13a0733dde68137ec1b31065f830", "value": "1"}
+{"key": "b30cf94733bfdc078f7576f4ff9b95e0ae672abacec6e9bceb0c29ecb90897a4", "value": "0"}
+{"key": "bae7fd0f03eb6267da191c7f8aba34f7475baa574876ead0dc47548a106d890c", "value": "1"}
+{"key": "64b5c1fd096f455abe57d312a2f7a39f552ed70fb39c40ebeb4a5d03efbb5e3e", "value": "0"}
+{"key": "1593eab41abaf4d4db0a2f0aa6412ec661b026607bf281557c6f6e994eb9e76b", "value": "0"}
+{"key": "8b107743706871490bdb9d3a9c2f0185a34a93ee5555bbd9b619a4d4f366ab2f", "value": "1"}
+{"key": "a0a531f414c13959940a0dbb672e79ec64c11c2d6ba9f85bd633f392b9c681f7", "value": "0"}
+{"key": "c0e77d23d64baa928672cfdb40b2a349cd1d194a1276fa1a8a3451a8e8aa6564", "value": "1"}
+{"key": "79ddcbcc878d4f6c997c2301c0fc99b013914e8a28f352c6d09a1cda73f343d6", "value": "0"}
+{"key": "496eb700ccb09a586938a5947546692e1b0ec0599c97715ada7435118f304cde", "value": "0"}
+{"key": "0e4aee9f2a1507a73269ea3229d6a3fefc9a50136fef48b155ac7fde70b34948", "value": "0"}
+{"key": "5fd4f919412c7ef517f78c19bef10958e0407ec788c61a5e303ef36cd273d86e", "value": "1"}
+{"key": "c7e34b28d7c9a86c55093cea82be30b7e534926a36727e5f7716838bd90314f2", "value": "0"}
+{"key": "874a72b145cbb4fc066a4c0eb5c7eb36c8a2e4df71763c39075f511fc06940a3", "value": "0"}
+{"key": "b0f2b70b267372e5ccb8d718756ede02b02b9ceb608f3700c9b396fcac94647a", "value": "0"}
+{"key": "26182ec056d620619a17a41a67bbd723ac53c2c6bf85a88ee97777a10b6328bf", "value": "1"}
+{"key": "d1c32a54d4290f9a14bb99b38fb72242dadcde67e17643ac02fdd71c468dcca6", "value": "1"}
+{"key": "608c7a8dd94a4427e86c598b16a242981f23e8e81d8ffb71ff56c6b8ffa8537d", "value": "1"}
+{"key": "66bac1d1854b16a3de2034685a820fdeb4cc8d3ee318665c7f5b2df03ae0727e", "value": "1"}
+{"key": "bab9ead428e13f04cf8f3928b8ed2ffaf6b9a1b72c6c027310256ac90c643a4f", "value": "1"}
+{"key": "6a01070a8eb271a740b8f98d705bcdb780a747a53f308af89e588999d0fd77dd", "value": "1"}
+{"key": "80af1eff1062c115a7a0470e4356ae639fc20de953359f2618a759aa7f49b855", "value": "0"}
+{"key": "d72b19fb1c2535a57ee448d08f1df81ca0bec3ce53f193638729b5c55c429f8e", "value": "1"}
+{"key": "6ac303f945deda60d6be7543fe25150b4233b034f1a99ab2a9e28b331e7a2eed", "value": "0"}
+{"key": "fe642e6aff5fe47b008b09a48d0345062b74fc050a39fabf424cb6475953a912", "value": "1"}
+{"key": "2ab91137997068f05bd9ce5c719d4174f9ce57444ab02c4d9fea246491515ce9", "value": "0"}
+{"key": "f3e52949d20e7518bdd18a97c488c947baa34057ed205cb487706fb67137a076", "value": "1"}
+{"key": "250f92cdc7618ef49961dbb19808cd36bbc6f2c24a5c5f6c634fa594e7cf28d5", "value": "1"}
+{"key": "fe627db2244298a26ed01857be00fa057fffe63669f9d8b152f4994a88a4a98e", "value": "32 ГБ"}
+{"key": "5ea1b706e3d336a378384172d6aa2504c88c72edc89cc3faed86bf13f31266b3", "value": "16 ГБ"}
+{"key": "2b2a6cbc0dc8a059a1e1493aed5a8a4103562edc47828d5540ce4f4fb48d7ea2", "value": "8 ГБ"}
+{"key": "3520e40a66c8b7b6faafe7b22b5ec0c2cf4f0e82ed594bb12371d07e92273a0d", "value": "32 ГБ"}
+{"key": "6c00eaf187b093d4965872cf3f6ab5b3155f7d8818f9d5df198b050f276ce953", "value": "16 ГБ"}
+{"key": "404a8db77ae0d2733024fa9b6cd58019c72efbf019e6aa192482ba7c99cc0878", "value": "20 ГБ"}
+{"key": "cadb0bcb01230d8e7f7499fb147e4a649796c98c941dc3f9465e10245ed6068f", "value": "24 ГБ"}
+{"key": "a0b9d178ed29f3b1a0b32f8f28447e5bb1b0ea0eb1af8431268f9f9f5f5305d8", "value": "16 ГБ"}
+{"key": "aea3aadc0db32337dfa3213380bfb3be5828093d6d88b2d97c0b723bc33d07f8", "value": "8 ГБ"}
+{"key": "ea79781b3da480c345bb29b077f3ca11bd38dd257eb2ccd33af0ce386d258569", "value": "12 ГБ"}
+{"key": "adbed24ee794788bf592278442a2c954a2a7817143ce6e073312076d9c2d4f40", "value": "16 ГБ"}
+{"key": "e8df52bf2bb0869175299d486843763fe1f44e5c1de854a777b7aaf4a7438ba1", "value": "263 Вт"}
+{"key": "627caf111907589ef2f3b60ebff5da6716977867cbd351f8432811f877e2955f", "value": "24 ГБ"}
+{"key": "6d5f9e3c11d40155089d6fe14af567cf67637ab83b04864f9a5a5c2d5ecd37f3", "value": "304 Вт"}
+{"key": "774de882fc45ad5afb1f70746f80c99026c4515abd60d9cb00eae8edd78d64fc", "value": "12 ГБ"}
+{"key": "2b016ff8b396b2eaba8a09b7a45c11414a83de80eb393117bf66421bef510d6a", "value": "Нет данных"}
+{"key": "07b6bcedddc694085a51599aa75908165d4587d46a8c6635174dea1a80c12d66", "value": "12 ГБ"}
+{"key": "65518077debbb8b87ed514fd2260f1d9771a56b78a725415b1a13cdbcbdb8560", "value": "450 Вт"}
+{"key": "83d1e5ec92e285d028764f8564ba4ef345d68003a3560e97da277366d5eef171", "value": "192 бит"}
+{"key": "dcea612696770a98e0c96aa688359fde528d4cbf22e42ce6b233f1fb9fa4d9ab", "value": "263 Ватт"}
+{"key": "213e57b42fff7cfa39167e7e5a656c31e089fc4e2a09d79a1f46776b7e5ed106", "value": "384 бит"}
+{"key": "287718fba08c85e0942a75a71917d5d68ac9cc3adaced4cb8b21224ebaa547ba", "value": "304 Вт"}
+{"key": "ca12c253b6ecb58f56b887cd90a28a5bc5eafbfe1c3f752c928c79a70673a14f", "value": "145 Вт"}
+{"key": "2a323af563a72e09ca4db10dd64f7897b22e342a298a0ff9321ca7c10255c4b1", "value": "512 бит"}
+{"key": "45cc197813e7318a61076d359d808ddb4cf36e0b7e9165182ebcc19972469144", "value": "220 Вт"}
+{"key": "4968a6ae10b125ed39462254d7e1d6f8376927a238b08d9c141250dfe297a068", "value": "GDDR6X"}
+{"key": "fd8627d5524f5e17968b62db38627d6cf4e1a68985b8fa2cd6239579b67afb09", "value": "260 Вт"}
+{"key": "dc5267b08484032c9492b4ac30d961e3939cc88d9f0390d607d9b2534b06a19d", "value": "GDDR6"}
+{"key": "f2722651bac750a076a7e71ea7e666e7f0ce9cd035e7bdd520fb23d89828f744", "value": "360 Вт"}
+{"key": "7fd10686f09c1dbb27692293922f0be0ccc83cf68f8e33fe9b61f54a69ee2d45", "value": "190 Вт"}
+{"key": "5874058ee291421903f4a3eea658ecba73e55d708882a67fd520bb6fed8fb747", "value": "GDDR7"}
+{"key": "fbf7d9a0f8f867493bd2618e6b84f77de19aa283af6623004f553def41ea355f", "value": "256 бит"}
+{"key": "a5eb0d6d54bdf1438ba3ab11b3dbf906191eb743d432117aab02f13f835ab51e", "value": "GDDR6"}
+{"key": "66852d20ffbb061cefffd6a9152d2eef361f81d3c12077bb518a4c5fabddff40", "value": "320 бит"}
+{"key": "2c6a93eb3bde54cfce50839379aaafd890c1ec937870fb2a631bda6efce5537e", "value": "192 бит"}
+{"key": "2a47b3ff305190c7bcc1f119bec40a863533988c12d159aec857ecd3a0bfede3", "value": "NVIDIA GeForce RTX 4070 Ti SUPER"}
+{"key": "a8acc8f27f4b218738b38fab003fc6b3e878bf750944296dda15e65e545735a3", "value": "256 бит"}
+{"key": "f043341a273376529b2947e733380773368c40f06da1df99b915a01cb29c7afa", "value": "GDDR7"}
+{"key": "4f5ce25b5c70173dc2036cebd97a26674e53a34904fe47a07b955928fc3dc120", "value": "128 бит"}
+{"key": "3f1a3027b45911c7eaca901e7162b6d6c087864ea2afaed67e0315d6b2f68505", "value": "GDDR6"}
+{"key": "7ee83a318bd4ba414688a81ddebbeef6432ff64930d9d8d85360d4ec7d0e1623", "value": "384 бит"}
+{"key": "c82a338279a1677706f724b1ff4fd60ccb9331a767b100e526f9b27ac23c6b4f", "value": "128 бит"}
+{"key": "3fb9bce1d391cede7de94e96fd9a52b0d54a8b7fb28884be34242402afd32108", "value": "Нет данных"}
+{"key": "fc60ea76a5670ce636dd58d4158c7b12915571fafca3ab6ee1c58b7f7daa3f8a", "value": "512 бит"}
+{"key": "2f477d07272761a70f4d0b62de934687e299be34ab761aa439e5665aef856ce0", "value": "GDDR6X"}
+{"key": "d6f87d00abb325edceecfbec1774551f461e67186870e35ac985b8a820502baa", "value": "Нет данных"}
+{"key": "895ed02e247b07b9934b0f5858ceacacd66006bfa01520afb02961d6b76cc790", "value": "GDDR6"}
+{"key": "ba9ea23010e592c3827962bf91eef1c67b21bb592dc118c944e1f917e177c329", "value": "Совпадает"}
+{"key": "5a77a754161b7e850743b19886bbbbf44f02821062c2cf41402716e9ae280ebc", "value": "GDDR7"}
+{"key": "5793d4d9f51e75b2ccc99dbbf4c670fabc5b4dfe96e15e6d36918b316dc64b40", "value": "GDDR6"}
+{"key": "69bb53524278704ea3684e89d2d9fa47dbe09f4e2b598535b33624f4ce88c0c1", "value": "Одинаковый"}
+{"key": "9145c08387369467869453b95a5ab267ed3d30d76eadae1a1ce9f99dcc21dbb7", "value": "GDDR6X"}
+{"key": "caac48cb8d1649cded06819186ae95e84a73453a66700f954bc7cefb1fcf6423", "value": "GDDR6"}
+{"key": "6710e37cf94a4dfd9f148c893be0a1a6cdb51a3dfe1933de1735308de16f7760", "value": "RX 9070 XT"}
+{"key": "fde3d48c25b56e9ec2f44e9026004b671b5d3b50cdbfe40ce8b3a0c4475ea72f", "value": "GDDR7"}
+{"key": "a07cda77300ec4c008ff6a59b4eb78b4a040755eba2d239355ef2927726fc22a", "value": "GDDR6"}
+{"key": "2f4b7bb6b0f6cbdbbd894925b69fc97835f95771a02426f43f4e891bda8c2e54", "value": "У AMD Radeon RX 7900 XT шина шире, чем у NVIDIA GeForce RTX 5080."}
+{"key": "f53eb3e22c9bec0e7c125e1fcf0274400a6d52a5110837e75c8b0bd0eec6a21f", "value": "Да"}
+{"key": "3035d3d7a1fbd861242059c3fc56e81af1de185dad87b00335962271a9542008", "value": "Нет"}
+{"key": "294fa8aa4ee7117288babb6366ad10682adca02fcae0bbc25a4811be98f4c5f6", "value": "Нет данных"}
+{"key": "fcbe90b15c2b0966c4f6b7385387cc9d819ba10916320c87c06f372154526687", "value": "RTX 4070 Ti SUPER с 16 ГБ памяти GDDR6X."}
+{"key": "5898267e388199beb8aedd54d4eeb92f4d0dfbb76bb26935634e229733d29a9a", "value": "Да"}
+{"key": "4eca2d938ac386981a4b3b8d35f9f6c555d042b036c7e67e2f3b63bd8615b006", "value": "Нет"}
+{"key": "d7949e5ea6323d3b2eb4d5724282bc3b0d9737633c9bca1841c2de45e615a3d8", "value": "RTX 5080"}
+{"key": "9c76d9ed1e719d890072cd5c9b9be2b6a8dcfb9da33862a022213d4ef997778e", "value": "Да"}
+{"key": "23dbfdc9c5aab755d7a4ba14d9494ae133d0e29e57c248a940e17c1973ee083d", "value": "AMD Radeon RX 9070"}
+{"key": "ba609ece78cd7695371cdd99e016328519e98ca7883b5477e729eb1a836e46a1", "value": "Да"}
+{"key": "4c9bf46db458907431471687da48c8f5f3252855c5682a1fe7b75a396f7a6bbd", "value": "Да"}
+{"key": "8f89e54ca1ff61ad2029cd1db3e1e5c3a5acb2aa0314fc4c767452307f70605c", "value": "RTX 5050 и RTX 5060 оснащены 8 ГБ памяти."}
+{"key": "a3f359e181bdb09e2f78d2b1dcab055be6ab09c216447249d6a9aa05948bb228", "value": "RX 9070 XT"}
+{"key": "40a434d65bd3714cbae5c1dbb4bd5555a075f34f6375ee23eb4a38ac45821bef", "value": "RTX 5090"}
+{"key": "118120204ba7a289b886be73370998b179c257de79c3ad311bad91d628cfe783", "value": "AMD Radeon RX 9070, AMD Radeon RX 9070 XT"}
+{"key": "6d0942e7d470772b3dfbcec648f229990593cbec5bab04eff40ba04ee8075f49", "value": "RTX 5080"}
+{"key": "0dd19fae5bb71de11c94bdcbc38d1a2825aba8e5d6f86911949b4e68928b28a6", "value": "RX 7900 XTX имеет больше 16 ГБ памяти."}
+{"key": "88727173b36e2f73017dbee2c17b13ab564092cf16a453c9df502bde748de2f3", "value": "RTX 5060"}
+{"key": "292ccd80948d73b274fd59a45afd68f227505dbf4d65cbf2678050bbbd328ace", "value": "Нет данных"}
+{"key": "a49dd2f190a154b051d55d9c47ad34a9f12d3120c0e023bbe51f8af9e6fb2c89", "value": "16 ГБ"}
+{"key": "3b5e13b9eb299c16d1a1a6b86a3881d40514a4558f42da1b1de3bf68f6064b71", "value": "Нет данных"}
+{"key": "ac39bb36f5d9ac8aea16358290379b6fc10115c7961323df93e2a62fdcf6d76c", "value": "1"}
+{"key": "aeac2869eeec07c4b392077c931316bac83d5b33eaa4b5837a83d29ab22e6a30", "value": "1"}
+{"key": "0f6c1543f37a3a745d6f2ed4272ed50c54b72b0030f3d69bd8469353fe04dc6c", "value": "RTX 5080"}
+{"key": "7620f7719443e628e4d076979fe13a523dcf220573fd24155fb3206b3bef9c26", "value": "1"}
+{"key": "c13338191c9dd472759a7200cce9d5cd0abc07794f5ce7d3d70a3c95d6daf794", "value": "1"}
+{"key": "7a0cff73613021431e9059af6cda03965634bfdde0e7e39e9947ecc841701736", "value": "1"}
+{"key": "f809eedfdac9f05224953be8529c47b0ad35fd8d78e71a3f2754b65d016b4c85", "value": "1"}
+{"key": "13e959ae0284b1a742b45c2d5180b11e8654b4a9b89a995fbdac5a875dc64037", "value": "1"}
+{"key": "128a4b1a24cf410ab189d940b2a4515728bff4daaf1fd5db6759fffd000bb8b4", "value": "AMD Radeon RX 7900 XTX"}
+{"key": "812d672679ff5adc8623c354d62e2da761bc57773ecce83ee6a75d183089a83b", "value": "1"}
+{"key": "d406ecb554a82f4737bc54762d671af2cd2af97940fa22e995d9d1e99069ad55", "value": "1"}
+{"key": "43daaaa4ba878239eefa5cf34559f53726abcc54b3c7f2252fe26f39cb758d29", "value": "1"}
+{"key": "f5cf1383ed35f4a95fa30159e0b7283da574ce369f6dda9af3694f84a86c840a", "value": "RTX 5050, RTX 5060"}
+{"key": "61df2f7ef91f05d2bf67fb3108ff279ee1650332bde5bfeb7431a2762535c2b4", "value": "1"}
+{"key": "0bc073b099d9d384501ff5d7e86a688807b78dad999f4f7efbc76a29fc072ac6", "value": "1"}
+{"key": "210331554e6b352c34b02f7e4106754f1a1731a4604d626206ba618f94231157", "value": "AMD Radeon RX 9070, AMD Radeon RX 9070 XT"}
+{"key": "dd45df72e0abe9d9baec6fbac40515443e4b8895c270b096216ee3b1b61674ce", "value": "1"}
+{"key": "fe2384d4353fd1a4394930781e7caeab971eea3128660ac36c9589986a054be8", "value": "0"}
+{"key": "79c3eb8e7242d10718b98e8e52d4bce5909f3b181842b0facfafe97d5147ecba", "value": "RX 7900 XT и RX 7900 XTX"}
+{"key": "7af37cab11140d3bf17f9d60630d9612ff38575844fdec70ea294f2a4e2684b7", "value": "Нет данных"}
+{"key": "df4d364ab8eb9b580f03152fd674ddff1b0c8586aa38c1507f17f783038e0c97", "value": "Нет данных"}
+{"key": "fcbd5b494cb0eb71af3a7e762276166dcd1975752466839985e79ffc1f592de2", "value": "304 Вт"}
+{"key": "44a4ba332bf63effd5640119fabaa254a3c654393b348d8f4ab78a2f06cb90f7", "value": "320 бит"}
+{"key": "fe576efb641e7d24ad9c44630d0eb003a4450b203cacb9d4e50e3ab523ba9f88", "value": "128 бит"}
+{"key": "963c51e071ba024bc8235a14a70e2d006c532666726318b78126381c9e970579", "value": "GDDR7"}
+{"key": "0dd186e67ecdd551350ed869de63a1fc04d12dfb1d7687bde0926f24978c91a9", "value": "1"}
+{"key": "bba4ad1191197dda997528c76ea5b27a887bc7b4089fa096f15045aa1ad02f45", "value": "RX 9070 XT"}
+{"key": "428844cce0691cc04d087ab27034e3ed11eea91e80377fed8f6b10633a291f2e", "value": "1"}
+{"key": "abcafe4cbc8f2c1c5c3fa77b2ceb215d6f353cb9445f5496d633460be67e321b", "value": "1"}
+{"key": "a11111b85f3d3b3c6a13c5507080b44c55fcb3b7796288ddba16053bf2e0aed4", "value": "1"}
+{"key": "373d8544a67488c4f7489fb104c05098c7110390225907e593dcea997d6e5fc1", "value": "RX 7900 XTX имеет больше 16 ГБ памяти."}
+{"key": "24ef935b5ec2004346bfe4ddd2f7373cf431678fa876d356aeca526877207bac", "value": "1"}
+{"key": "2a99ca3b64b6572d24ca50d0444ff96a1f2b4b4b72454e67a192a58cd4e01282", "value": "32 ГБ"}
+{"key": "f53e2f3c3af3c92eeaff5211ea9b8141ce27e5d4d114f73b01f22cc16e17c936", "value": "1"}
+{"key": "71eaf1fe02044b08035b81a66ae57330a487a920120f886e516973a268eded9d", "value": "20 ГБ"}
+{"key": "752cf3836168ae73ccf82d63dbf4f7b0577cb20302bdd0d461dce449994654d3", "value": "1"}
+{"key": "0a4cf4ff5e2f493c26f36092ed692899af41322f11e69d7bf66f8ecf966d2b75", "value": "0"}
+{"key": "2e3f8ab7d6adaa545c21cc2736fc36c732ebbe5529bb6b2b89e35e98932e12dc", "value": "1"}
+{"key": "37514a0d2abd767cedc3f4821fbe03e64e1535f10d6fad180d516d7b5829300b", "value": "16 ГБ"}
+{"key": "67333b65bd6c990ca807db9989a1ac6f4e24bb57fd61857a6e8ade731c8a4180", "value": "0"}
+{"key": "1051d94c3858ddc52e03669994bc5fc7a300e5042ab381811fba64bfab8b9e74", "value": "1"}
+{"key": "9dfe375e653398c7cc18d078f32d60df223ccd0b8867e0042679fc11be31a571", "value": "1"}
+{"key": "152bb3f3fc7bd9786fa9f2e2af5314154eba564d52ee73b66e6a241d790d7c94", "value": "8 ГБ"}
+{"key": "49854cb6924bb7c8c3c8c976cfffc687b63f479a708b506adec4a530911743f1", "value": "0"}
+{"key": "3eec647bb69fab5b0fb02b8485ec8665507453445a65b97500b6954e65d96e53", "value": "1"}
+{"key": "3dadc6b078ae86b4333a07ba4fe4aea2b2cc0ec658596ae6a6bf68cb8b10909f", "value": "16 ГБ"}
+{"key": "c6320e3170278623cd65ca7808f456612736f3ac519632a20dc9328074ad5658", "value": "0"}
+{"key": "a613e5b9941299cef0afa56373098ae8ba90c15052f9424cb629fd927efbb0cb", "value": "1"}
+{"key": "61bea830fa7edeab7414838727dbdf8f34a577c162f172bd1b265d44847b66e0", "value": "1"}
+{"key": "bde07d9212e38b84bcd0ee2fb96e547a5dd06f4d42f0a46c13120b50e66b6421", "value": "24 ГБ"}
+{"key": "9189f5b63adc76a606c5787ce4bdd8a6f31399ddb5962251f9f03687ffd8f32b", "value": "0"}
+{"key": "99f5f3b0984d2a851fad27c0d3890cfa54f5fed44590bf65c0313fe2b78e314e", "value": "1"}
+{"key": "d446489803b64e0196a661874490892eb6c8bd48196b262b7428bfa01ae244b0", "value": "12 ГБ"}
+{"key": "1135453293cec94cf1fcd3c9ecbdf17a7f954d4e3a7c027a37f44a682c2599f0", "value": "1"}
+{"key": "b4386babdefada4a1ad377935b12e0d4bf8b67fd7a0897f6c1c2de29abbe2512", "value": "12 ГБ"}
+{"key": "10290d12226c34ae134e37246be08a3fe3292c45b15b9367ece34065eefb8b5b", "value": "1"}
+{"key": "8eb9862f55d33bde37009b5db1f4b99127c786993fdf15aaf95bae7b68d16bea", "value": "450 Вт"}
+{"key": "21746692adba60ee7e1f39038cb74ad9c65d655c3bffd78fd022298e71af85f2", "value": "263 Вт"}
+{"key": "021aea6e3b03027bd9227d1d3205e6b5503bb5659b1776fe3de60a509b6efe7c", "value": "20 ГБ"}
+{"key": "f360f4518d73e74db3f5b0073bd8b0ced7bc480d1982cd3e1f4a4609a71d4986", "value": "304 Вт"}
+{"key": "9a5b5c577e3a3379481e67d0058f40c24b6d97bbd5a423e62d4e0bdfa8f193a9", "value": "16 ГБ"}
+{"key": "2042470ad7bb87af4456460798ddfca3e0fb5ed73b71a233d44be45d0a3f34c5", "value": "145 Вт"}
+{"key": "a6bd13d790bebce10d5d6a24e643476cb0e71df9886e2e54d170b4de62d77e24", "value": "12 ГБ"}
+{"key": "a920cad1e387d36fc205813e35123a1f99419bf5ac0430fdaf8991c1e0151e90", "value": "220 Вт"}
+{"key": "2de9c4f7e280e8674fcac4f5a5f3ae6cecd31f4dc1dd07a52bf5d8250b7e855f", "value": "12 ГБ"}
+{"key": "52b0412fb820e76d51f57d1fab04c101049bceab2e00be1864948b9ef6139003", "value": "260 Вт"}
+{"key": "4842114ff2829aca67bc7e85e6957760b3e7036c4273f3b23b8e9fb44ebef60f", "value": "360 Вт"}
+{"key": "8cb9c4300313053b43d191bb5bc5936d98a347fc94b1be227356c2e88b9e2dce", "value": "145 Вт"}
+{"key": "ab56ad62b35f9957d251e9b3ad796bb7afe79500f9fdce52bc829ae070b04084", "value": "260 Вт"}
+{"key": "9a385d469f6a7434ee060f588c1bbb4410c45a2be43f5eb57fcb987599a458b4", "value": "Нет данных"}
+{"key": "ec91f9df785064e67304d3503c522722b7cd65d67d46f1809df96131dd2d69c3", "value": "190 Вт"}
+{"key": "e0d458c6d4edab28492ab2dad9193be2c7f49df979dc8f79e42e40e6548ee7c4", "value": "256 бит"}
+{"key": "1b8a46a3c083c9a8976b4209302d9d1fb97abb679f77cb86941e50d4eca91b7d", "value": "256 бит"}
+{"key": "d4ef58cd833be9587afd8e91592de5d9e728a604b1fd7a5e7dd17b442274c40b", "value": "256 бит"}
+{"key": "058af43483725b696ae5777b31d6a6e75459c6a87585e28344848ee17496255e", "value": "320 бит"}
+{"key": "8b29e4a262ba257b9198153f3f244f66a28ac88d893b28a98488a850faf9cc2f", "value": "GDDR6"}
+{"key": "8796f7fe67eb855a98a426971b23cfc532b1b23c66d751db0fb50186f38fb8fd", "value": "192 бит"}
+{"key": "1838616bf80e992c206b21c49ffc47123ba3095aefccd56fa0f1d1e177cbf8ff", "value": "256 бит"}
+{"key": "d142ef7aff712d299b924ef7ecdefcfbc7113cf9e023346cdcd825b3e2803249", "value": "GDDR6X"}
+{"key": "372cf1c12c91639f68409d3a6c7145e9d96552a8ea43f9956fb6c919d9a97643", "value": "128 бит"}
+{"key": "6160a3cdc3ef55ed535915902fdec93705f9db88ef2d9f84cceb0731998c3984", "value": "GDDR7"}
+{"key": "75e7f89c4f9c60d673716a54c1aebc2ed3457901ff234582a92b93be3fa05cad", "value": "384 бит"}
+{"key": "a8c2d3ecbc808a499ff502d1a99c3e62d3a5b804cff9d8efb211fd9a9bd2367f", "value": "Нет данных"}
+{"key": "e461527ace3ab162520c8ce3618491f6f6c904475ed9a4bf954e19df68227bb0", "value": "128 бит"}
+{"key": "74d8d5a64fea42cd0636be0aa2cc02a4ca045e3bcb4fd79ec7da7357239db2b4", "value": "512 бит"}
+{"key": "cc03ce5b0f251c3041003f54f92ffac06c0103b9419879dbfd2be16489139224", "value": "RX 9070 XT мощнее по числу ватт."}
+{"key": "108cb178cc2ebf625a05632e8b2c20098c82236dd669bba20afafb9a61a64044", "value": "GDDR6X"}
+{"key": "6123468d087e39446ba8264287a37d0b5f777e5f89cf0ac04eac8484dd6a67ac", "value": "RTX 5060 потребляет меньше ватт, чем RX 7600."}
+{"key": "fd2be35b08d64e11a53b90dc66aab7f7cb7c71be1f7132b4693203fcf3497e77", "value": "GDDR6"}
+{"key": "0eae2886e6b3d8d193ba86aad486ae0ec5fad385e6140d5c7bdaba3ee3fdad78", "value": "GDDR7"}
+{"key": "57945f7ad2f1b0c2d59d72d3fad110638912853e597dbe5215c3677cbac653bc", "value": "GDDR6"}
+{"key": "02479c140061eef9f503787dcde11693f21debc80c793a92c0f019416c4f6afa", "value": "AMD Radeon RX 9070 имеет больше всего видеопамяти, с объёмом памяти 16 ГБ."}
+{"key": "1f18072b46f2d306a9c890a4cabebda02b1bc2e7ab3a53ebd8afd0486eb309de", "value": "GDDR6X"}
+{"key": "784a1c1e2b1028262591a7e2f058bf0ba82596cf5a44a3f9a5041cde026d31e1", "value": "GDDR6"}
+{"key": "bbe565ee585d1cf506492b67dc66b13d00758e6f18fdfc4458a95a6cd1e349a9", "value": "1"}
+{"key": "d7a0593d37e1b38458a9946dbf3a3f25d11fab5fbc3c5d661cc6c2970b517dfa", "value": "1"}
+{"key": "f34ad940c17e68dad19c4da83d406b622de5e1f2cea8ab085011a45384fe272d", "value": "Нет данных"}
+{"key": "32e07f0b6e1b2f47bdc58069e3cac068d711ed16aec879d4fe2b90228ad81e48", "value": "1"}
+{"key": "e2ae8dcee392ffec75346e48c30fbe8d5e10520baee8a8cdb8afd3f9f63f4068", "value": "GDDR6"}
+{"key": "5b4a865a19da4d4d0486734e730c9e8d033aafc7024c88f09abd92e2a15e8c67", "value": "Да, верно."}
+{"key": "230a749fdd07a3a1b8143dabfe37f7fab5cba75d30878b549344031960f29c11", "value": "8 ГБ"}
+{"key": "3f6fac9d0753533248d673bd92a51624bf8fbd806aa853ba746ffef31de1fab8", "value": "12 ГБ"}
+{"key": "c5ca1cd21dac313c5f9e2bbb6499792349d72c7a55209aa50f222074fc6ea197", "value": "220 Вт"}
+{"key": "7941fa5419f349eef79b7d3492c677d0530fcb0c54b7b6083892f346d313bea2", "value": "Да, RTX 5070 имеет шина 256 бит."}
+{"key": "1ae68e771618c3d505b5da8919e9e18d26b1c1d0fa65e71c6d16a4ea3cc01ebf", "value": "190 Вт"}
+{"key": "8c2100a7d8ca9b2e21a7fa0d421be7d428faf97fabe6cf6bccb62fc37a89e852", "value": "Нет данных"}
+{"key": "f32478afc0bb09f5331e59102157f7d13d742c178968a4f62490e58daab6957f", "value": "256 бит"}
+{"key": "df570632196062b221de8cfe601a17fb75a5b3c33c56909554b08ae4a5edbeec", "value": "Да, мощность Radeon RX 7700 XT составляет 245 Вт."}
+{"key": "78af118c0b3d43f5927ca60b6620592778bbd4911522bd8eb28e1f53729d91eb", "value": "192 бит"}
+{"key": "09e44f07101487e12ae12851fe18c9175c8c8376a162f9598721b790438420f7", "value": "256 бит"}
+{"key": "ae4c5510bf752e73d35092d77e54f04803c9397c89f28d09b826f63abb683d7d", "value": "Нет"}
+{"key": "1e04217e1cf4ccc85f576d0a05b4424e959207ddb95dce661131f64e89d0e744", "value": "GDDR6X"}
+{"key": "c5913dc64113d9bc7115d78b053f341d3b8cf5d0497d529bb678ea283fce477b", "value": "Нет данных"}
+{"key": "9546058544337f162874b5d0dd6aecabd8436a471719fe73c6a2fc8e9e62fd9c", "value": "GDDR6"}
+{"key": "2dae3f5384968ea091074ed8c9965895ac00e83d3a3ae527e28e7d88fed004b6", "value": "GDDR7"}
+{"key": "d4567c3cddad1aebf127fb6830b0598aab147918a480914eae94b38908f192bf", "value": "Нет данных."}
+{"key": "6d4fb354c93ed3c7a6d8735d423f5ea915ee4a0a8350e5dd61a0010b12e01a0f", "value": "Нет данных"}
+{"key": "c89d00f547bf494d783460522688d6d7a0ecb97caca4591c85656e1078390d7a", "value": "RX 9070 XT"}
+{"key": "c1223f583940ca3169c8f2b2ab82ee9d4da7a7f6c170123288e61b3fe30ce08e", "value": "Да, одинаковый объём памяти у RX 7600 и RX 7600 XT."}
+{"key": "f05e38aded95fd1a58329546bdbfa842891923df070433499155990fe843f684", "value": "RTX 4070 Ti SUPER имеет больше видеопамяти (16 ГБ против 12 ГБ)."}
+{"key": "90718b67f18502f94f924b96ca7c7ab01e74133227d79edea4ed283d45628736", "value": "RX 9070 XT"}
+{"key": "ca794c5cd2c40dade0135ecf64c3735f1a3bc9b7796cf100bb180ed00cea4f35", "value": "RTX 5070 Ti"}
+{"key": "4a30df6e37ca9d4d3f812e6a74f274fb2dad5ab4dc5b9b3643ba53ed0974c62d", "value": "RTX 5090 имеет больше памяти, чем RTX 4090."}
+{"key": "6dd02576c2273c9e57f9f63c23835917d26f92e71fa35483c9f28fe2665c04c4", "value": "У AMD Radeon RX 7900 XT шина шире, чем у NVIDIA GeForce RTX 5080."}
+{"key": "1d37de6bebd6355cc5e3a2ab73121c8641ce01aa85abb590c9d3839cbde1748a", "value": "1"}
+{"key": "2cf0ecab8a6007c4ae803f6d3845c9ed6d47dc99e1f31b114ad8aef35374866a", "value": "0"}
+{"key": "b1a0c49308f30e750c863190e03bd183e587046899c2c33e6fe8abbaf5de8003", "value": "RTX 5060 потребляет меньше ватт, чем RX 7600."}
+{"key": "2433072611e2ff8e0c9a99c1e45cb49c237c35105efacb5b388a94ba99d6e5ad", "value": "512 бит"}
+{"key": "0c736f4ba185deae8909ad589e34834ddf39826d205140903e172a78c87b3a2f", "value": "320 бит"}
+{"key": "972629130f75388ee4ffc4c866583e2df0fa295dbeaa27f1e053c36f287aaec6", "value": "RTX 4070 Ti SUPER имеет больше видеопамяти (16 ГБ против 12 ГБ)."}
+{"key": "5400acacf2afab09d1daefd8c154bfb2a38b31ab133c26df68c18cbe9b7ac529", "value": "16 ГБ"}
+{"key": "957cfbfdc36e42d3a4bda0ac2a60e4542f0fec1d4abd97ad5be627f12100a350", "value": "8 ГБ"}
+{"key": "db9163cf6a124317756bcfd012172658b02d3e7b3616dc2714b8edace1e321fa", "value": "RX 7800 XT"}
+{"key": "87098401dbef370e9be2d3acf2e27b9e4c0de24a7658bce3c95090c4ba0148a7", "value": "12 ГБ"}
+{"key": "4ac3dd0f64dd9e290c53664ad2bcca5f5343a301236f357b64921c275f8757ff", "value": "24 ГБ"}
+{"key": "ff815caeeab5c204a1477ec7b468359daeb9b305e583cf47f8dfb00e8133f100", "value": "Нет данных"}
+{"key": "71b086d8f93ae825638838b04029e195836f83de18525e1f3aa8b677ebd22d5e", "value": "192 бит"}
+{"key": "a0429b7651e68c168442dddfddf2e64daabb084251e2246131432e355cfe9ca4", "value": "RTX 5070 Ti имеет наибольшую мощность TGP среди указанных видеокарт: 300 Вт."}
+{"key": "206840d7200e182d904e9f956ac1330e24359894db45468f893e27fd2e76dd40", "value": "450 Вт"}
+{"key": "d7747af6d0dd817ecca0aa18d3f3914eec07a15d97da333b078b99c1586acfff", "value": "AMD Radeon RX 9070"}
+{"key": "5fe08bc99158acf6878f1a69bf8da6a6c7c54f6df772c53f58feebe974d76f23", "value": "3500-4000 Ватт"}
+{"key": "eb119d87b6945ed245bde759bb1efc712dc9e0b79777c63313d8e36cd9964691", "value": "304 Вт"}
+{"key": "ad694811c58984199add7cdaf1b1f76f2fb187d3f67d43e47d35bbc6f63328a7", "value": "Нет данных"}
+{"key": "aea86ddb628b96edfe35e58a1493268fed1defcdfebf7f07957ec74ca874892a", "value": "Да"}
+{"key": "25af5cec6dd6840f41f57a86d71a0282553163e366f2e15ae75bf8efeedf1dc4", "value": "220 Вт"}
+{"key": "cd339bdc3b13ef0b6e0a96277c2efc5e677c1984b65797f4921317c2a4de8157", "value": "RTX 5050 и RTX 5060 оснащены 8 ГБ памяти."}
+{"key": "d3c567c33ffe7f683eda3a35c4d68fdb8e13e18b5cf06a463faf7fdef01e08c5", "value": "Нет"}
+{"key": "398673512702e9b21f107b8e7ea167126f99b6d5ba8f389588921210ee73cce7", "value": "Нет данных"}
+{"key": "46fa610f5e86b8110a32c6a97d11124ace6df536ba9adaba3f7aa07c11bfe891", "value": "360 Вт"}
+{"key": "4c695874b028c806ff6f9b52fcf5da1bc0f44534d82157cc59e3798adc310647", "value": "Нет"}
+{"key": "4ef0fca853b7f40941cd66c077863740fd5965157ed2c71fa983c8ec457aa958", "value": "AMD Radeon RX 9070, AMD Radeon RX 7600"}
+{"key": "ecb025fc7d5becc7f27edb2246f14f6fa82a04330c2497c76186df7e950850bf", "value": "Нет данных"}
+{"key": "5fab39e5bd09e67c4f729b35d7496aa079d4b56945e04291ffe19833228de1a0", "value": "Да"}
+{"key": "7f3464d47a689d8d1fbdaaa54de78436fbedd2f18e5d43dfd8ec3e3591c6b724", "value": "Нет данных"}
+{"key": "1f472aea3e51bac8a7e432797464b387a34608313e3995ff74a17a9ae71d09ab", "value": "Нет"}
+{"key": "3f7388b7607c2a26a33015cf7ca7782bf6e89298b721f095618682737690c84a", "value": "320 бит"}
+{"key": "1738bf178eb95d540452e146d4beb7bcaea5425fbbce532e336518d49937a899", "value": "RX 7900 XTX и RX 7900 XT имеют больше 16 ГБ памяти."}
+{"key": "c846e36ea3924089b8a628e31c98f05f105ca0693430c09387b5b0e28476b322", "value": "Да"}
+{"key": "5578b4ffd31a32bed6f203498f12d73323320a677ee1100fe698a5682a9e38c7", "value": "192 бит"}
+{"key": "37bd8b815ebddd69f4d5370fd1c835226120baa8d4519464c3dc2ee4dfdfc276", "value": "Нет данных"}
+{"key": "33c885cedaf892a753061d392825f02a42d4749f4d775d419042fcf000137a40", "value": "Да"}
+{"key": "2afd11656354ec7dc18785cb27ef99966ea436ac8517a2ee5ad366b627ca32ab", "value": "336 бит"}
+{"key": "53be302edaab43f61225d7a14e6748a486e6a4bb37acfedbc1c48a2b5787cd3f", "value": "RTX 4090 и RTX 4080 используют GDDR6X."}
+{"key": "e46f70f4757c046f2302c743a9a3cdb64d23bb6f3d14d29988bd9496ffefad85", "value": "Нет"}
+{"key": "7011000b3c3a31e2eb94f071339bae6242bdbe5498d14e00b8a690f32072d1ef", "value": "384 бит"}
+{"key": "1c59528930df13572c3675717e6fb4073d309c6acc59551cbca9a729b263b7ad", "value": "128 бит"}
+{"key": "3d17756ad53bc0703aba68fee0c5a879af8176c8ff5ac4156fe5a011ada6e09e", "value": "512 бит"}
+{"key": "7026c960573ec64d4784abf8a8f4366bf31f077164b45e2f9242c86329692d6d", "value": "RX 9070 XT"}
+{"key": "5fbb96dbe9f6f67e1ec11f5bbf7c37668f2b0abb3facea58d5ca7fc4604a7bbf", "value": "Тип памяти использует RTX 4080 SUPER: GDDR6X"}
+{"key": "e7f90a265260b5b4a2d8bdcefa8ed352392a6bd48307d5691e7172aa19b8cbc0", "value": "RTX 5090"}
+{"key": "24928fd5b10e788f4d0c737222db0ca71edb1d89dda86ac613b30dec2496acda", "value": "PCIe 5.0"}
+{"key": "aaccb4ccf583750ed7304b3616b06885ef87f2ab5fc222663923a7b91d587994", "value": "1"}
+{"key": "89025f31dc174accfd80e278708bca1f6b3aba9c0c3c989655bf1108a5e11991", "value": "Глобальная память"}
+{"key": "f20aeb509202eb190281d11cae63557983cfceee845a24f197b49005e422c40c", "value": "RTX 5080"}
+{"key": "fb1f34d5b3774badaf2f0584363c451150da48220bfc15f3afe83014f1af7180", "value": "GDDR5"}
+{"key": "9ccf0a9b4d77eded5901431b75e2321d51cd217f4cb0176b24a1b8f2f10c6e0c", "value": "1"}
+{"key": "14405696d7fe99ccd64461f728f075321aac6b019f370623f8056d86bb058ab1", "value": "GDDR5"}
+{"key": "9313cd7287f4d39a3016d9436f87b4151836ac57ea79a909ff279fc5265ff280", "value": "0"}
+{"key": "901ce206ca3c794bfc57ade7997630f0d429526cfe1211c705b927f019fad28a", "value": "RTX 5060 потребляет меньше ватт, чем RX 7600."}
+{"key": "f224cf5e0b0d271fbbec6fa429f64d89034449d46c607afca15850dab630cfb4", "value": "GDDR6"}
+{"key": "ce818d0b31f27a7b8f28b55648eba961baadefa04263a9b45766580727da3763", "value": "GDDR7"}
+{"key": "156f94db29e924538da5251896628c16eb44780edb30b25e89a9fcadab260df2", "value": "RTX 4070 Ti SUPER"}
+{"key": "30d1230de5d667ca739e178f10af74e079f63b092a87232396dac9f8acbf73d9", "value": "Тип памяти GDDR6"}
+{"key": "2c23632e5c9d301d9b7e81a6b654b3aef7a28cb34e8130e1df3706f39bcd0128", "value": "0"}
+{"key": "ff809f85cc1db16aed564dc5295b22b716cade64bbe4bf0e0a898beea8d2cdd3", "value": "Да, верно."}
+{"key": "71964faa248565fa78cf2fde0fe871bd9053e666ec1de6274e0a980bc9ce122f", "value": "1"}
+{"key": "7ba02bf682299a6c39a8b46c0edee44af9229619c286714ec99810f9b251dad8", "value": "Нет данных"}
+{"key": "2004eb3ad2c7c447131963f20c18e258969fd33c658b5e18c1943ba88301c2f1", "value": "RX 7600 XT"}
+{"key": "a83d522b07a12f1221fedc9ef61085fd80870d905ce69373947497c79960e807", "value": "Нет данных"}
+{"key": "5715b362402f9789a73f40892333a5211f9a534f641fbc39743be84f914f24b0", "value": "1"}
+{"key": "0e7eeef2eb427cbc581ad91177f143a065efde79c4fb0843bdfc3b23449bd8bb", "value": "Да, мощность Radeon RX 7700 XT составляет 245 Вт."}
+{"key": "99b68e94b9240ebc1b235eba680aa54b0b9654dc93e9ac1fff0e7d5c2935a56e", "value": "RTX 5070 Ti"}
+{"key": "f814d03d6dc6849ef25f332db9562c614bf3e94ef880e95b6b2c05868c7ad95c", "value": "Нет данных"}
+{"key": "abc8e2ff95510366efe329638bb336b601d9d95c0f71cc5702cfeb76bbfdb40e", "value": "Нет данных"}
+{"key": "4baa45e84b9ee7f2b76eb9b7f4b9a6d87a5ab8dca4217a5867a0e894c6ef4098", "value": "32 ГБ"}
+{"key": "911cbbc3026ec508a68eabd202769f43f49c0f55bea9b52bc2b1a0b370448302", "value": "Совпадает"}
+{"key": "ec41dcb094a11395105c62cac158f99ee111ebf297428b5f66a0270db1c3418c", "value": "20 ГБ"}
+{"key": "b28a37990e1748acf6717486104917974c03732d6951123b1f2b95ca181dd65a", "value": "AMD Radeon RX 7900 XTX"}
+{"key": "d3919518ccb888a331eb3dede558597cc1bfc94ce6ea899370d05166761b8893", "value": "16 ГБ"}
+{"key": "0aab1249b530ab364c47e15d8b3409d8ab8dc70c9253803fa041cacea88d6281", "value": "8 ГБ"}
+{"key": "b25cfd8d125aa89605b9bcc49cda68068b8864d1727476266e433332bc9052da", "value": "RTX 5050, RTX 5060, RTX 5070"}
+{"key": "4831d3f403a5d75350c509aee9b5cd8aa25ab741e5294a1a40317aba2bb93af5", "value": "RTX 5060 потребляет меньше ватт."}
+{"key": "be8066dd0f74a892d30a016cdaee7307e218609bd50f07541c4caf10eb28f591", "value": "16 ГБ"}
+{"key": "16e472baa1444b3024086e3d2dc30ff266e634b5bc8c3ef9e384e277a0bcc22d", "value": "256 бит"}
+{"key": "2c6c3e2ab08538f6d5399d06237b8fb9c5a06a0d742482531ab08fbcfc0d2450", "value": "AMD Radeon RX 9070, AMD Radeon RX 9070 XT"}
+{"key": "d7a82c456abdc30e6587ea275ef98c7c1a93e04bba33af3c4a19453e5821a5c2", "value": "24 ГБ"}
+{"key": "de416ec9167e8aa83e91175b45b6e00e401e45fd08a54150a18d32862146f54b", "value": "AMD Radeon RX 7800 XT"}
+{"key": "8a1362a86b62fc04a10b876f69056ff92f37e68e5ea5a02697712ca8bbfb7d3b", "value": "RTX 5080"}
+{"key": "bc86c293611c99783d19d6e6c7b9db6b87e0d1a1cf6ff27f130321f2804c1718", "value": "12 ГБ"}
+{"key": "6938f924d3b65b4f074fa08be21c28a2c3057f5e7e048a10cf17b7c45aa9bcb8", "value": "AMD Radeon RX 7900 XTX"}
+{"key": "a41d663f4bda2041295a0e7e908538b13cef252d16564f2244aa8b8a346232ea", "value": "12 ГБ"}
+{"key": "c90158e6279c43d349be7712f7db5cbffa41f70deb11fd07d11117ca3a73fd8d", "value": "AMD Radeon RX 7900 XTX"}
+{"key": "ca78da21b20d8ffa7188111ed9fb7faafaf5e40282f262037265276c9f9c6365", "value": "RTX 4090, RTX 4080, RTX 5080"}
+{"key": "28a0d900f8bc8a4a860ffcf6490ad0b6819d155cf392411b679fefd34c7fe6c5", "value": "450 Вт"}
+{"key": "d052adc4c10bcafbcbcbf9966f15cdcdc3204c41f62d433d9ce069a3235ba653", "value": "RTX 5050 и RTX 5060 оснащены 8 ГБ памяти."}
+{"key": "63bf04631331825428202e6c36f4c6d274dd5204499b6268fa4ebcabaf793e7d", "value": "263 Вт"}
+{"key": "25974cc265210d5acafa23cbba6ea9ce64b182ef538f5089ceac453378ce949d", "value": "1"}
+{"key": "aefcf6298eb414cfbad9666675cb246a6c05bc5f0ab06845c14d85cb5db9cb06", "value": "AMD Radeon RX 9070 XT, AMD Radeon RX 9070"}
+{"key": "b75b043c35ea5640dd1c686546eb80fa96fd1b56e8ba894f6467d24e5280406b", "value": "0"}
+{"key": "3500f7510e38826d95cb8dc12239c03479029f1a38e80e9f7e79a595c996de82", "value": "304 Вт"}
+{"key": "e2b1ae61c587b1940708777f054cab3526606ac11b8e0f9730aef2e4ace9cd10", "value": "1"}
+{"key": "feb1520d7c8432bbfb9c18b91ed51ddb720f279bd6fb57410528b479305aeee4", "value": "RX 7900 XTX"}
+{"key": "5b6f4c0006fa1050547a6ca6ea51fb619eb79cc01d0802ed450c8d4114ad32d8", "value": "1"}
+{"key": "9995112adbdba4dc6a29ad10305e5a01399f88a5bdb483dc8d81177ead9d9353", "value": "145 Вт"}
+{"key": "46eccdc717ec47ff58a7b5f5e91f4d733133eac9bccbc0fbc4f744cf62db92b2", "value": "1"}
+{"key": "36aff2b861a1351b5dd2cf6225580949dfd4a642f26b6915e809b1a1a828a18c", "value": "NVIDIA GeForce RTX 4090 и NVIDIA GeForce RTX 4080 используют GDDR6X."}
+{"key": "aa8292c9eac3db2dbe754f9bceaf3973fef8d717b38102dba4acee7f4a3f3ded", "value": "220 Вт"}
+{"key": "b9fceecf3eee3e1684584f3755aa88cd5cdbdce7568e0958dab3ed0ba08310a8", "value": "1"}
+{"key": "8488bab5aec45a5900899ebcf63b9581574792264963a81b9a2cbdfee577aefb", "value": "260 Вт"}
+{"key": "2560b4f88cc25c636b31e16ae0d6daee69e5a8fbe98299e757a0edb508099566", "value": "0"}
+{"key": "1af30e6026b87ea3399eade02b3d0176677c4abcff7572ecad2fd140afaceb70", "value": "0"}
+{"key": "b1fc0ff7ea86683156718e02e9bb6c5f75857faa41fe5417176a4ceac730bcb0", "value": "360 Вт"}
+{"key": "a4ea440951cd7904ce1f427ca54a802ae34af222988971a4af24c6b811937353", "value": "0"}
+{"key": "89b5cd65284a16b6820008ffd5004506d1bd5a0d6a2476098a9fc6e2f64752f2", "value": "0"}
+{"key": "023682f78fd204b8ed64cf2431073e29a39ed880aad1861e4b7896d53be0c171", "value": "Нет данных"}
+{"key": "6fb92edf78dd1dfcecbf0d4bf681a2a357b6520d7cf16114f314a64b6d0604fa", "value": "0"}
+{"key": "b3fd8a3003121bae52646ffcb2fb2ffdfddebe4fa53f143d01108e2df3ce3b4a", "value": "0"}
+{"key": "883d85cda0c7542898eac945b4fe8a06ee6331fdb3916aa746bff0ec53e12269", "value": "0"}
+{"key": "6267463b5b9ec0d2a4e07eb741e8da4d7d64d6b6c5b0d9d0c545f0e61fcc06ef", "value": "256 бит"}
+{"key": "33112a9081e3084f36582def15798731fdf270d29b79b6217450fb64acc826dd", "value": "0"}
+{"key": "8a14cbf7fe9528eb97a345e28da76aed6907c6560c3ccf052f885ea6c2afe252", "value": "1"}
+{"key": "e9dd23345b4565e2079ba103923ff73652ba9336edcf669907513a892e3b1017", "value": "0"}
+{"key": "ce2e6b9585329d322595cae1bd8f1fe85e12be427db69bdeea28f8a01e492e85", "value": "320 бит"}
+{"key": "f4e016802b5b885e5d9ab23d885f40880d8a0ac0c15eb2e17b0b01ea8aec47d2", "value": "0"}
+{"key": "a01aa12b3471f03c9af5f8a789dd9baa3ab42f77cab9c93779a9fc8f569ddae4", "value": "0"}
+{"key": "f3ac0f1e190ee85736edb3537616fbad5afbacac4c2df031c1821644f492cb59", "value": "192 бит"}
+{"key": "6655815f6b41b5b1bc66edea083697262afa7fbfbb93c7a3bd264c1a39050827", "value": "0"}
+{"key": "1c4ca7bdd4d56525738a18a34c97e1219314cf8a25a8e5647df8fae02a261a50", "value": "1"}
+{"key": "a975a560a19adae855eed5be76c523852cdee57c6e101e242dc7b79e44a0c1b7", "value": "256 бит"}
+{"key": "5951bccddf8bb328d81959670cc4f0a35565138a4a6125fe46bfbb270313dcf7", "value": "1"}
+{"key": "25b7697e113997366cc834d2154f9baf049689dd7aca6b6ad541f7698dba933a", "value": "128 бит"}
+{"key": "0b6ec56dbeea81e887350179ff20a4684983b06de78ceead3ce814ae9df21399", "value": "1"}
+{"key": "bdf84713d444e5ed7afa847302d9f1ff7047ab8a67db5761202185a441528602", "value": "1"}
+{"key": "5f333f4c0a6784ca8f670a3c43804c854a5f3bf210cd04ad4abc4896cd95fa82", "value": "384 бит"}
+{"key": "29418eb3f0f891f545b29f1460cf264026fef100459efe3e362e79c61c1a6ba4", "value": "1"}
+{"key": "b9e90c59327f2241277857db0a8b77254541dd1546c1888d055f7e03f7f44c2d", "value": "128 бит"}
+{"key": "b9f699d38d5c5def9ebeb4626b45cc4d0fe08147cb41cb5d3ef086e692a005c4", "value": "20 ГБ"}
+{"key": "d70f91b8e8fca9d9e701e26a0ff58548c27a88deafc156e06b4ee01439a11bcc", "value": "16 ГБ"}
+{"key": "d95e030a836950a67744c6afa9c97d995be3f34357c3bd00088a135cc47e3f3f", "value": "512 бит"}
+{"key": "32ad697b6867e54501a1a4301152607c88315c3d984e7052dc75427211ffc97b", "value": "Нет данных"}
+{"key": "73ed1238620db71306e7c439b3ab9defc8aad045817d3409f821e2e36f637428", "value": "GDDR6X"}
+{"key": "e4dafc96bca0c329b263aa76c1541fb3d56aaa6694226e86e76114bd26195595", "value": "16 ГБ"}
+{"key": "c082500ed57754bb066c45f1079220092ead77ee46c68f30e7cd989d6c7f3675", "value": "24 ГБ"}
+{"key": "04da90849f6f2bdbcd6fdc342f440d3dd404aa7508b9d062e23ed850cbcdc96b", "value": "GDDR6"}
+{"key": "19144025cabdcc55d9c5706c09c0672f782a5d38c55fc7293c66f8310bef0f31", "value": "16 ГБ"}
+{"key": "64ef4e3fb38c3666a256c9b4dd1bf11ef9296c0becca67944e73d1757c912b0e", "value": "GDDR6X"}
+{"key": "803f98b634c8f17c97a450a22b3092d348437d0258b9c67deaea6649b4dbfe9a", "value": "GDDR7"}
+{"key": "96a04785707133aaa8e79f2a56e08ac20d0f307ee07a014a7c69ad95b54c74f9", "value": "GDDR7"}
+{"key": "ba629241b6cf57d5742d62441942590cb424ef042c257da4944e81cc5c7e57e4", "value": "GDDR6"}
+{"key": "570be9898099d027f721e99aed42965881c7640d5e20870d7a81020a5c0b4f94", "value": "GDDR6"}
+{"key": "29e4225e9a027945846f5d2fbc0f30609f66b23a2ce4ee19805fd95b96c36b5b", "value": "Нет данных"}
+{"key": "1bc59b99930004bcc5687fb63e0266c97b59a0e7ba26636f2a5eecaa6b6deb69", "value": "NVIDIA GeForce RTX 4070 Ti SUPER"}
+{"key": "9061539a66e900c5a115909e33bdea1831d29d79242bfa739b4d8c9aa62cd8e5", "value": "GDDR6"}
+{"key": "a52a16d9a95971fa4380b61451a1ad7333a9ec8b299216020abd33c59b76afd1", "value": "Нет данных"}
+{"key": "05e1ec104ad5cf8243e681292704bf9fe7d801f61a520c9593fddd1dbfb7eaf2", "value": "GDDR6"}
+{"key": "ef307b89b746c356265c4b4cc8e74371be7c020993b3f1bba79e3cfc0e981bb2", "value": "Нет данных"}
+{"key": "26b17c0d4a22796e2abef9b671878b7f114d9876845360d897581f84a3430916", "value": "Одинаковый"}
+{"key": "c009a2dca52d08b900d510972036b2c737f1e2062fb784cd9fb28fd7b5633c02", "value": "Нет данных"}
+{"key": "2785b1a3f36b49b2be41554a92388a0dde8c32d2dda87e7dc5c21d86794b926d", "value": "RTX 5090 имеет больше памяти, чем RTX 4090."}
+{"key": "9c6cff7a9b2f7f63575a16cb926f3513b48853126428a20d4ea37e8d4494048b", "value": "GDDR6"}
+{"key": "51bac7939419ab9ada9b1ac20e6abe770bbfd24aff7f9830797d9dc70421fce6", "value": "Да, верно."}
+{"key": "9531de97404b11d864a1dd228b3ec32d9ef1c2adddf039d0d6804086680d8c37", "value": "RTX 5050 и RTX 5060 оснащены 8 ГБ памяти."}
+{"key": "314aaf6570b94b71f29bd6934f8807366eae5daaca8effc2fe80b58985c30394", "value": "Да"}
+{"key": "402010dbb0ebcfe4559acd02ad42d3df4a04e2efe85d9b532d0072a928de61d3", "value": "RX 7900 XTX"}
+{"key": "3c38edaa2a499fef53de83669a0c8fc0a5b2aed95c2875c0b9c55f147d65dad1", "value": "Нет данных"}
+{"key": "c9e7e3b3b7fb7d63fd7702a2e7a72b5b7dd000cb12ab7037f6afeaf5d4c7c979", "value": "Нет данных"}
+{"key": "33142fc37b6dc95a218bfabeb2397dd1b00aebd36981c5054a91c8aaa329a745", "value": "32 ГБ"}
+{"key": "ecc1c1185ea5d95f0df8c9424b4bb414f10e9ae2bfba381b5289efb6784271c0", "value": "20 ГБ"}
+{"key": "d8b0ec5a14d51c8c69fb7710c5d64211ef43933534da3d12d35f140592aeba77", "value": "Да, мощность Radeon RX 7700 XT составляет 245 Вт."}
+{"key": "5728701665c76bfc8fb9e2ba019b5fa61002aeff53cb8a76535a29b73487c710", "value": "16 ГБ"}
+{"key": "eb703550d556aac284b99619e7d09f0ae42dae45a1ec7e9ffd879a6b71c06a56", "value": "Нет"}
+{"key": "4677e6a100e4ce8fee65e89b72bf773005fe4e9f8d7ab77189c5d9312cb86298", "value": "8 ГБ"}
+{"key": "0e3610a103fa2e328ea8c9d611ed80025b42032c295f485a9ebe9cb69ae03a7e", "value": "16 ГБ"}
+{"key": "b645d86dfa1d68efcd57005120d4e7a45512df68cdfb177138b6df862bf3ff2f", "value": "Нет данных"}
+{"key": "3c741083a411733aa7ca8aaaa6df5e0b5ca3d8d012b1c80c495787f1023a885a", "value": "24 ГБ"}
+{"key": "6ad8716a033f420ed9c514343b0d53e86b06d229607a0d7095f97ef39f9122ca", "value": "Да, совпадает."}
+{"key": "cff13ea4f88b2cec3852ca0db13a84b633a5055b2c58d16e78e21ab9506fbedb", "value": "12 ГБ"}
+{"key": "8cba5a2497af332b122ad1a9afa776f746ccb389fe32f6f6603fdd3dd3bdf8ad", "value": "12 ГБ"}
+{"key": "5ed5860de4c8660b8e93fa8024813907b6786d7746d6346c52e1734bd4e929d0", "value": "Нет данных"}
+{"key": "aa8340e934c092f76136c213b80746ca36a172dff6b1e1fec746596bf86c04f1", "value": "450 Вт"}
+{"key": "df68bacd180f02daa417867564a819ef5db7e2aea95c923a3960fc0d7074ec4d", "value": "RX 9070 XT мощнее по числу ватт."}
+{"key": "a376c454210798f4a88f8b0bd70b51cab17cdb8fb262babb532de54eb3eebf7c", "value": "263 Вт"}
+{"key": "f317eebb363eb23cd36e3332512d652bf16363644dc517bbfeba383b01a848ed", "value": "304 Вт"}
+{"key": "0b26ad91eb29f2c34922f69d7c5382dc0626acd2b3d3208a2dba084cfa0c7595", "value": "145 Вт"}
+{"key": "3d128cce063afb5612f6324805cafbcedb255715782a5523136b29b305c206ef", "value": "RTX 5090 имеет больше памяти, чем RTX 4090."}
+{"key": "57a9e3ad2a2316f992dda3e93c76fa540a9b5737b36d7342f1b627fc4d0bdd43", "value": "220 Вт"}
+{"key": "e4406effb24b84ffaa9deef10cc5957411ff7c0cf0f4d987cc13d56f289a0c9a", "value": "260 Вт"}
+{"key": "5c4be91fedc44b64fb8faa4cb720696fc237b590d301d058e8c6196e9f495936", "value": "У AMD Radeon RX 7900 XT шина шире, чем у NVIDIA GeForce RTX 5080."}
+{"key": "73442974b5ee6ddf5d74f1906402b77f70c047115ac726b2fab0281fcbaa3cca", "value": "360 Вт"}
+{"key": "699a3e3159eb31acaed70629f320d82986114e20008fee98242ef232a65544d0", "value": "190 Вт"}
+{"key": "84f332c4bd7a4ba38d8e75a3a716ec26b2e7b1628683f09b004ed5c167a12160", "value": "RTX 5060 потребляет меньше ватт, чем RX 7600."}
+{"key": "773bff2eb5c8a4ee02c806a0c5995640c80354ca1958beb947579a5ee02ed996", "value": "256 бит"}
+{"key": "055f6e1a96e20a58da20c902cce9d3584c309e572bdf39b6608c7c379cab98e3", "value": "320 бит"}
+{"key": "337b2b22abfbfb8faa8cba69e8157760736a78b06e718484424fd91a6d7cb082", "value": "RTX 4070 Ti SUPER с 16 ГБ памяти GDDR6X."}
+{"key": "661a77424f24b08e3a2d7b3fead91555d9808f7c26b35498c5b7041d9ef0fe4d", "value": "192 бит"}
+{"key": "03344c6828b1457851eeb100895ab12c0ba3fdb47d1ba7bcc521b7d9a415fec9", "value": "AMD Radeon RX 7800 XT"}
+{"key": "49c5770b07d309adf6682dcfa7396186b76174bd759b29c738980787e1d70120", "value": "256 бит"}
+{"key": "544d1bbd7c91928acb46e9cb2b0e191916be06e9ee6b2a566cb447c28d2edd65", "value": "128 бит"}
+{"key": "79841b9bc9826d212e3f2c97179f1609ffb91f852337b6163cdd9534965baafe", "value": "384 бит"}
+{"key": "42411d8b3871f5dcb619db67c2d22f7e9fcd1af49218230dc0851cf3c82e7839", "value": "RTX 5070 Ti имеет выше TGP, чем RTX 5070 и RTX 5080."}
+{"key": "d83258210eec8f2cdc67eda043209da1f9f0e68d2fe8fa4140f3cc41582c18aa", "value": "128 бит"}
+{"key": "dd72a6f1d79ebfc79bbc692bca34d1b8c6200405b7fa70c8b96d9d1c328b3823", "value": "AMD Radeon RX 9070 XT"}
+{"key": "6e609839702ccffbd71a5051055f0743bfb2fb504541d7d3a106552c3375bf88", "value": "512 бит"}
+{"key": "568900a49e2ed3e680e106646e72f2e533718c54dad157bb4c75f787e358617e", "value": "GDDR6X"}
+{"key": "ee6d9a0b5d71da8d25d121fbb83c5192b69774c2decf2eb1a3c3bc12636fd4e2", "value": "GDDR6"}
+{"key": "45237c66c7141225e55430346b8962b379a71ec9a159bb4cdd44ec5862c88a89", "value": "RTX 5050 и RTX 5060 оснащены 8 ГБ памяти."}
+{"key": "585c1405861d18e3e3f230766045b4db6e66b6dd84b57ddcbe3294607ef96028", "value": "Тип видеопамяти GeForce RTX 5060 — GDDR7."}
+{"key": "7f9cb9c14af8735dab9e037e8e583c6c1fcf356fd0ef4e23d51961263780d712", "value": "AMD Radeon RX 9070 XT, AMD Radeon RX 7600 XT"}
+{"key": "c1f3f13f71757e48240c841f1d2a669b9aa24abe0babe86bf9317a2ef7e47bd7", "value": "GDDR6"}
+{"key": "43cdb21da01ab8ec6d43e7b1a19ea912e61acaa2308fc90cdc8b46a6278f0c2c", "value": "GDDR6X"}
+{"key": "202b52adaf329e8b3431851d189f41e114fa012d8b54369f3cd57a0913c4c9ce", "value": "GDDR6"}
+{"key": "cf9f8e9073d850c1f60913c8c9a6c3c050bee77f2c04ac2d1576794d61787e0d", "value": "RX 7900 XTX имеет больше 16 ГБ памяти."}
+{"key": "f2e3857a0196c4f3b4c4b129cf6367f30c95d0ba1e99144cfb380bf292403295", "value": "GDDR7"}
+{"key": "6e8c3e6b1086867afbb3c3e7022247dd2c9fa07b05918e2457d9a7a24b8b1196", "value": "Тип памяти у AMD Radeon RX 7900 GRE — GDDR6."}
+{"key": "427c64e7b37c83354b70a1f1e7f37c93111942d9adba4de73a09d2f36fd3d4a0", "value": "NVIDIA GeForce RTX 4090, NVIDIA GeForce RTX 4080, NVIDIA GeForce RTX 5080 используют GDDR6X."}
+{"key": "6decc8d08b7695b6fd7c9d63cc919e2277c49b301ad13b992eec29f004b649f3", "value": "Да, верно."}
+{"key": "b31d0b37b22080f569b735abd6367067e71820f79a68362e9c9a8af475fe6904", "value": "Нет данных"}
+{"key": "9bcc3fe9bfaa699bbea0d30339238d5a3eb4b67681a985015d34b10897acf38a", "value": "0"}
+{"key": "1ab228606f456bf43f7a9a6c8e63098d4b037e7eb6abbef511ed3201b189f9e2", "value": "Нет данных"}
+{"key": "27ea5282397f74c632af65c8d973929d7dc5ec0a76ba0c09ceb9c8e4c464e400", "value": "1"}
+{"key": "7402c7aa37cc41a10eb0e98867f37a2f5aa6f458ce61386014a187467e895629", "value": "0"}
+{"key": "764305e91a7365fdb9237f37a052cc0df85756e15cd1679a7c80c571a995797f", "value": "Да, мощность равна 245 Вт."}
+{"key": "6982cc483f903dc7065ef46eafa7b61518d20345525e34d19cf748ce096b2987", "value": "Нет данных"}
+{"key": "d25e186531bd3d49dcca5a0f8f5095aeed8f30fd4675d454f18feec5c49ff22c", "value": "Нет данных"}
+{"key": "c190160c79949ca3d712d6aa61f092734fc576b010afc7bceec5d9aee7c9d842", "value": "1"}
+{"key": "999db6a8187ea3db6d53307d064d379a8b59f613e1f52f2211a799b4b042321a", "value": "0"}
+{"key": "ca30d4c939c6bc21527e9614051de13acd69d85dd01eb41eaf94f12773e384ee", "value": "Нет данных"}
+{"key": "691f0f9be73ea8bb0c3af852e6a5dec81655390f4ea57900d7fc1bc4cf84d030", "value": "AMD Radeon RX 9070 XT"}
+{"key": "641aae2477640a094f704d5082c412e0ae00d53aa9989ec0882b35476ca69f69", "value": "0"}
+{"key": "853129f448d1f4b55e22cb3945bd85544ae784570d88290faa62730359819924", "value": "RTX 5090"}
+{"key": "b06a87c1af16cf8e27708f1998802733496abdf8cf5a74325b3f7f4d3b4fd92a", "value": "1"}
+{"key": "675ec70f45c76d350447561e3c318e0108a2759bddb694cd5e98219137330fff", "value": "AMD Radeon RX 7900 XT"}
+{"key": "77fd35ff867893fd0c3d710e6ba2ccf0d077b83185fd8e9d8e83dc3a32f3fdcd", "value": "Да, одинаковый объём памяти у RX 7600 и RX 7600 XT."}
+{"key": "96c746c919a52e427e403a69f690c88d04431f994ac2b4464f44e43826f3f59a", "value": "RTX 5060"}
+{"key": "4ab7c796db834bb80f72c309f0c44d91e6726e989a0b1ac2a2ee0ee307c03ba0", "value": "RTX 4070 Ti SUPER"}
+{"key": "2c9063efb977cd27f2e906d22ada33b3f32660ae0828d2a08521f35a232404af", "value": "512"}
+{"key": "bb8cc8ab38fca1bd39278b9e3af235734102ff73a02e68d0520bced4d40f2ab6", "value": "RX 9070 XT мощнее по числу ватт."}
+{"key": "9338fae6c81245ce57e23ac99542caceca71aa2c7a56adcd3d28028aa1d8fb4a", "value": "Нет совпадений"}
+{"key": "c6cd0c1dda28b921b72dc53b402818c9fcf5ac2d63d75a288c75c506f8ba1da2", "value": "20 ГБ"}
+{"key": "c53041ba9771336f3e35dbb33ce3be67ffea4da8a8aeace0c6e3d12073f858fa", "value": "Нет совпадений"}
+{"key": "fa8d5f3344aeb82b921dad82976e886186a040b2cc51b417ea4bc8f69df7eb8b", "value": "16 ГБ"}
+{"key": "90ff387e08f8e888c7ee5a95dd9f79281a1ecec1c7371196723d57a1bf68015a", "value": "AMD Radeon RX 7900 XTX"}
+{"key": "415b9d92610466145303c8237cc39255fc884d8e1b3a1c732e4e14cb74298e13", "value": "16"}
+{"key": "8cdf1587eb4b7e1a64e290c4fd983ce9d73af4dfe2939567d73a7aa7d05fb596", "value": "NVIDIA GeForce RTX 5050, NVIDIA GeForce RTX 5060"}
+{"key": "5a6ec5617f4a18e4aac0604dbc95a94be0cbc5575f67959b70fe4e30480556ff", "value": "16 ГБ"}
+{"key": "e1ef88d91902aed75182e9917a57c37a2a076afca252c225ae14775d99db3caa", "value": "24 ГБ"}
+{"key": "89dd09ecd19773e4ecebef63bb05236d596e57818aa657ccf57b9e34b3bc5da6", "value": "AMD Radeon RX 7900 XTX"}
+{"key": "ebea9d809a4014297974564d70fef8f8bfe5ffff4fbc175d0a20f279dc16787f", "value": "16 ГБ"}
+{"key": "c62b13108f981c8073cb2d4afe500cf25d62bf97ad6d25fb786c231613c78107", "value": "NVIDIA GeForce RTX 4090, NVIDIA GeForce RTX 4080"}
+{"key": "c0cc1b10b20a46bef774664082ebc00a63bc103b454254d5c2872205d5550d34", "value": "Нет данных"}
+{"key": "93402da7dee5994dd5a5f068d8172f78f5ad893c4919d1a99d958dede295fb39", "value": "RTX 4070 Ti SUPER имеет больше видеопамяти (16 ГБ против 12 ГБ)."}
+{"key": "d50b0e2c59b504c816fbba0f1ebd8d564b34027c9cc9c6c9a06c772778ca1022", "value": "450 Вт"}
+{"key": "393c3761c2f42bd4f30e8cdb604887e6bbdce8abc3bfa7f14e7516b41b6948ce", "value": "1"}
+{"key": "aac8ace55b200b090ebfc5502daa2f296d68b20b971c4daa7979740520d52c7b", "value": "263 Вт"}
+{"key": "5fefd6d79812148b875a306f8b36f2fbe30e1bfe32ef0ac726c676db99c5d3fb", "value": "1"}
+{"key": "9d4e362a9e3418eb33ce61809ae45cd2342eb086b1a755c4c7f71acb95e45315", "value": "304 Вт"}
+{"key": "0e02e6e47009b5d1ef74448a8befff762a24d5a48832ed4a73972f38515a1998", "value": "RX 7800 XT"}
+{"key": "25d0d126bb47b27faeb174e0024763045148846f56067139d871803e9af643e8", "value": "0"}
+{"key": "ff54c763bc0d280bf5f4a68d1daf8cb33ff1093ba451f40cce937c491704e636", "value": "145 Вт"}
+{"key": "42229577d788bf535f75ebf832ca18ea87e05f307d24491a96673faa029a84d6", "value": "0"}
+{"key": "39223dcd889ad9d5c22b793765b9c1dc48df8f106e9792a67fe0f89801f8904b", "value": "220 Вт"}
+{"key": "9a4f35c5f78ca8646680c061e1502365804d8da5c83121032fc4f79d37d01c51", "value": "1"}
+{"key": "aae21adae1a7e45563902d01948ce70b34fa396659c8233ce367d8e72883e01e", "value": "RTX 5080"}
+{"key": "6453a8cc3eb01f07f76bfce9627e3a17d3b93c6ed5308b475ec3a8e526d109c2", "value": "260 Вт"}
+{"key": "e87f5a0bbe2de40e2c8e644aa5d1e9d00a79c5044326565372e291a05851a951", "value": "1"}
+{"key": "ec91cb67324a28dd07ed6063f6673f167acff0e30a20f3e1b845769082ba849b", "value": "360 Вт"}
+{"key": "fd7deec06aa98b77426b37ff3dd26ec7768e8b5f917ff452615d797988a26cac", "value": "Нет данных"}
+{"key": "3bc2068e7b25e955348990ee5509d3a96455cb26a81d26ad74f2adcb617e4ef3", "value": "Нет данных"}
+{"key": "213f609694d092e4116a148ab2ba5af3a5d1b94ad71cd695fd2a7d6d3662093a", "value": "320 бит"}
+{"key": "0e36bfae7edc9ecadbb8c3f3cb950996eec6588ea1ad819c1b6080675c45b917", "value": "192 бит"}
+{"key": "6bb495abdc2a98fab0147ebdaea4eb9e5d86d9e16ab25af83642c2e11a1fe937", "value": "AMD Radeon RX 7900 XTX"}
+{"key": "b9a6747ceba76350765b523dec7995b823d46bcf278709cf61375afc4cfd9491", "value": "Нет данных"}
+{"key": "164498dc995fbd40a99b3bdc87884fa40a678ed330db55aa8889dcb595c6cd63", "value": "128"}
+{"key": "11327b1d09e0baa4f8c68d433d2b77fe67ad69a17f503315cba4f3f98796fe90", "value": "384 бит"}
+{"key": "f87e71d2c29df654f73b44e62c14b91351964c120744642c615f2e2a10123886", "value": "RTX 5050 и RTX 5060 оснащены 8 ГБ памяти."}
+{"key": "ba533b0092b95a6575696c87458c068e79cac8d9db564b2cbab6d6892b2e0a8c", "value": "128 бит"}
+{"key": "078af91f3332ef9c9975590040a3cb5c87c375af7712311c7a5ad43c74d0d228", "value": "512 бит"}
+{"key": "fa0168b0742b0d06577a5fcc482240d7d213a67579eac88bacdeb513fad00975", "value": "AMD Radeon RX 9070 XT, AMD Radeon RX 9070"}
+{"key": "becaaa4773a547d48046abc2f2d75e10073db3a299d54249ab5e2e91a152f4f4", "value": "GDDR6X"}
+{"key": "3020892c5e72b1c4bc355fd4c9e8ea74e01e50b25f1b01802e599286b7c9a36b", "value": "NVIDIA GDDR6X"}
+{"key": "b296a5d60c80040667eba97024b45430199d3f1d649a152c2eb18d4645e3df96", "value": "GDDR7"}
+{"key": "ded05a1ab055a8d3ffa8a6cc1aab2cd5fd8195bb94d2d3e239d5b15a6158da3a", "value": "RX 7900 XTX имеет больше 16 ГБ памяти."}
+{"key": "3b2505e6ed85a6fa0f8396236375ab738bf0e97dd9108a9a0e0aeca5865e385b", "value": "Нет данных"}
+{"key": "e805fd0cf9dd55a735db156af5dcc1d5e04a1e96acb43e6ad653f4aefaf3f910", "value": "Нет данных"}
+{"key": "0c3ee7915c46a48a38dbc31242fde230488432e7acc47e6bba80f99992119380", "value": "GDDR6"}
+{"key": "65b4c2929fad670e4ef7fd5a885f78dc38a0101e39d6920c3390876a32774429", "value": "RTX 4090 и RTX 4080 используют GDDR6X."}
+{"key": "e011956ff3e4ec566f55ffe16aa3c19de5c56e46bc20415810e9059e0ce38618", "value": "Нет данных"}
+{"key": "b901bbcc96a9efd162cdcd790031467b67eae4412ae368dcbe79ff1cc4ee6a7a", "value": "GDDR6"}
+{"key": "ae1faf991c5e467c192a4c1cb615dc3723e591174a96ef1d1e6b62c9d9fd98d1", "value": "Да"}
+{"key": "4366ce9a4d9d07872487b848a9250874f2b324550103b6ac9bb764867a8079a0", "value": "1"}
+{"key": "ea4ec807231c47cb5fd88c684847e9418189afdffc54bdb6a3f1b25566d7036b", "value": "Да"}
+{"key": "64b0eee7c180585f8cb3b64e8c2fcba2ccc3307736916dd1dd66adbf6618fe47", "value": "1"}
+{"key": "9c1c30f75a0038c12c8340a5a460854262ea5c438484cb9dc1533dd1af3de6c6", "value": "Нет данных"}
+{"key": "80fc74908d762ad1b8e65fcc69e7d5a2a0e18e0224c6d2016017ebc379539e36", "value": "Да"}
+{"key": "4ed3cacee62fa8661ddadfc2682d4e1a819cc2ae68984d300237dcdd2c961c3d", "value": "32 ГБ"}
+{"key": "ba01c5590ed2d0ff76b5673469510baba05e4b6b9145deda0c1aa3a4d697b317", "value": "20 ГБ"}
+{"key": "f0182b01547c0850c1eaea1f30689cb50942425fb6f3f953eca00709e0ba2588", "value": "Нет"}
+{"key": "e3783cf3d53da6b1df80a2377f32a15afb74b148183ca49a75c6b5c24b44d31b", "value": "16 ГБ"}
+{"key": "8c155658a0ed0ef01c579b94ac9874ce8d71ef7d7bc66773a355f009778f85f8", "value": "Нет"}
+{"key": "d0e76eeeb501d57313dda9277aa0f9692af4db84d2744efc511dabb9d270179f", "value": "8 ГБ"}
+{"key": "791e78ba8e815b8b7adeebf197c23ff0d6574f7dbce92b95106ccaff21f6957c", "value": "Нет"}
+{"key": "d504184b17fef4ce90c884c661b92b2ee766bff0a1cfbbd0493ea7bb5284d8ae", "value": "16 ГБ"}
+{"key": "d883307caa1a0c955d92072ffa95127b1f822d7a168fad7a744825e06b0d03ad", "value": "Нет данных"}
+{"key": "e610f06810f0d5ae5d66130d2642e9dd99533ec0f7bb559c89659776ec695b43", "value": "24 ГБ"}
+{"key": "1515431164aaf2af94459df6ed3a247cbf08e180b40fe5fbf674d19d0a30ed2a", "value": "Нет данных"}
+{"key": "14b521e0eef70ce89a0b88aa470a531b5ce2221f71b7827c9def8e06aa24505d", "value": "Нет данных"}
+{"key": "64f8878ac9591091cdd6742dedf19c980ace742d014df635f476fdc81a15371f", "value": "12 ГБ"}
+{"key": "1932ecbbaa50a708395153fbed4b0614a03c9dcfafa2c583061d99015d82eb4a", "value": "RTX 5090"}
+{"key": "cc6eecfc6dff8cdb427841c5b894a5841ceffee740f3a6cd79c59af475680239", "value": "263 Вт"}
+{"key": "4002eb6aacfaca36792f99c3745c267a095583d88758ce3a647f58584768e892", "value": "145 Вт"}
+{"key": "65ebb0355adad006d0769248d92a7e1518f43e60a49c7a2be41ccab805e2eb01", "value": "RTX 5080"}
+{"key": "4235f0c4a5eac6015f3d48de31b73ab4cae20001e32d08c38ff93a98c86de4d8", "value": "260 Вт"}
+{"key": "8ef006ee37f124699fe7968b0fddfa9ca056b201528de087e9d584272adc1e4f", "value": "RTX 5060"}
+{"key": "b59bf49ec839e51696b8375650dafdc231db2cea6fb89f1d70f57df10c74505b", "value": "190 Вт"}
+{"key": "d29921fa66deb828a186f8982b13d8cd8853dcee2bc9eff9174fb0548f7c5801", "value": "256 бит"}
+{"key": "06c4119a7a37ec918fdc2bc610da772670779b45e42ed3b6f7e529a95538f6cc", "value": "285 Вт"}
+{"key": "de6460228dfc2606b125dc58482ec722868ca636b60528c41cef8793f9154fd7", "value": "256 бит"}
+{"key": "1b40243f803ca1fefd5612aa09631d55925b6625348965d8a3de35b7c595e335", "value": "Нет данных"}
+{"key": "9fae54bf0d451fcde2e18085b578ddb73661005532b6e7a1fbf300de7b25a2a2", "value": "128 бит"}
+{"key": "e636def3c9a0e5d5100715cbcbd71eea7208f873ccfd027fd23e4d671888dcc3", "value": "GDDR6X"}
+{"key": "b65ccc48b7f569b6de60d3f9189578df4cf5ee482560b61ee5facaad2554c4f4", "value": "Нет данных"}
+{"key": "c356d3e80ba14bb8da55bd9a68d8d5a11ed98b19cc2861bbc4c0bd3003879c90", "value": "GDDR6"}
+{"key": "7b88cfa19b6cd27257cf482a185c90681ea9dab4c2147927db1f24d024fc66fe", "value": "Нет данных"}
+{"key": "0545cb48ce6a8601808cdfa6c4ece416e46e4ff11b31597a666a3cff4d1828b2", "value": "GDDR7"}
+{"key": "5cd0dc889f5c83a9cfd8046696af4a5713454c75cba2b5df50c2ef61f715d4aa", "value": "GDDR6"}
+{"key": "3d680be77147a315dc5a5123dbaf4286361667bf5b52110f7e93b263bc978272", "value": "GDDR6X"}
+{"key": "9af16a8590d9adc00650c4e3c261ae245be85ef2e2ccdc067f35f4050cd242d7", "value": "RTX 5050, RTX 5060"}
+{"key": "5cd330c659e7090a732b045a3af13a5f0d05d221889a3c02eec47f4b777beed2", "value": "GDDR6"}
+{"key": "ee15d62fa4d76358d25b378f97fb83d9f84237f8bae5e71cc7c306d3c43ecf43", "value": "Нет данных"}
+{"key": "4bef85a09243b1fbc28f33fa6b89bcce949b8a87afba51b9b2338a23604c811f", "value": "GDDR7"}
+{"key": "7f6931a83afa3d14aa8974eaca3557f8f15b18ac9f6c0b1145484cf046aefb20", "value": "GDDR6"}
+{"key": "910b98ac2a49691bde4e27abd3367a9a58b97b4dbefb60ae6e5978f1f6a21e9e", "value": "Нет данных"}
+{"key": "9acf91b16b24adcea4cea0c5a98735ee8bcfe9e0de8f8afeb16f57062f6883c2", "value": "Да, верно."}
+{"key": "5cb6b3e8dce9a9c7399a0776510ea67460fd3dd1897eabea6bf7cf013575ba88", "value": "Нет данных"}
+{"key": "774fa2ca8af8e280dd62f3800f27b3993b2d339f7c1d65c87d88a96afa8f2560", "value": "Нет данных"}
+{"key": "6b96e24db7376a0b9ce495fb75906b5ffb6d5ecfdeaa1d27c157aabaa145043f", "value": "RTX 4090, RTX 4080, RTX 5080"}
+{"key": "7c0257bfd0bf878c430c162e9bfbbfe4f395f57a111116de32192295811c1b29", "value": "Одинаковый"}
+{"key": "0c9c9f0eaed74d4e7b4db8a7f3eb67ec8550226c343717b997095518dd4065bc", "value": "RX 9070 XT"}
+{"key": "4ccb842785d3b1775ab496e63669770367503ed43adaa001ecd9a355630faf0b", "value": "0"}
+{"key": "08af2b020fdbb485244b0229a7f1806c937e99e1bb81ee815f5e2808a6673a0d", "value": "0"}
+{"key": "5a503c0f8549fb00c746233e076f4f5d1805702938f7eaf16f50d8edc8dbe695", "value": "16 ГБ"}
+{"key": "7de95f386baa8b2d794d4c38f054eb44c226e8cc546f3c48a25afaaa80fa7082", "value": "1"}
+{"key": "bb94f88c1d2327925aaf01efa8467613e5667ef3b7aacb0b7606eca26ec0f7f9", "value": "1"}
+{"key": "78948a7d87a05c6caf8b882bd5289426e188be279c7201289bb36b343c80b081", "value": "0"}
+{"key": "7da8faeeb7b7eb4ef1e816691b655cfd2f1ccf3d4582be74e0fa23771eb65c76", "value": "RTX 5080 имеет максимальную мощность TGP (360 Вт), следующую за ней RTX 5070 Ti (300 В"}
+{"key": "d29e7d66b94726fa978012c0617ee9ee9d7be9073506b6f6642d619a72e86297", "value": "0"}
+{"key": "7910b4bb0866a396d327c89a086f9f25e7c86d5ff2b8249f3e771140cf290b7b", "value": "0"}
+{"key": "b01424010635289efbaeb7e6d3bc2f5dbae3d5eb86d0b6b0206a7eb2222f7f4f", "value": "0"}
+{"key": "0b75f7e50dc44c13e716153b742509bcbc2e4c8a09d04bf60c6addc26d2eb034", "value": "AMD Radeon RX 7900 XTX"}
+{"key": "5945ef99a9dccba449751f2fc7843f1b03ac97feca43ef0a237f0235e766b798", "value": "0"}
+{"key": "fd13ab1ddcba08d342586bf90c27d9e4ae9dcbf20f79cd860f5bde5c90ef48f8", "value": "RTX 5050 и RTX 5060 оснащены 8 ГБ памяти."}
+{"key": "4c40b632063ebdb421d11c079b3fdd46534c211f91ff1f3c554d58624b6e2cac", "value": "0"}
+{"key": "fc344ec3ba60b6c624ca646001ef7ed5ed960a2d94fbf41f421e4c041111f2ad", "value": "0"}
+{"key": "a83ffa278ea29ae63ab91145dd3c2b3c5f60331023c61a12c1ea5f083e45f1d2", "value": "RX 7900 XTX имеет больше 16 ГБ памяти."}
+{"key": "8b8a2c1138fd0641a15dc54f3a425ad15a6b999da2e4d36fe304b9a0096c3630", "value": "Нет данных"}
+{"key": "2b5018c982a3de9d7ddfba706be619ec0dcbce6ec323c90a5aeaef8560e820da", "value": "0"}
+{"key": "64027f9d057b0998a4da26ea88e9590207da65ee29f0a56fedebfbe5a6656db0", "value": "RX 9070, RX 9070 XT, RX 9070 SUPER, RX 9070 XTX"}
+{"key": "b7fcf95c576b624de76026aa3c0add8cfae1d4c3f59f26e09da0092b314ff926", "value": "0"}
+{"key": "cdef10d7503ca73876adc71428dd59ee1d1985ce7227fd89997b4d0c5925dfe4", "value": "RTX 4090, RTX 5090"}
+{"key": "fa9fe9c7d5871ffc7be2126a2c433bdffc786ca8a7f6786f235b2491b9b922ef", "value": "1"}
+{"key": "fad4e1de16463fd05a89a2a5f6bb1d1de77e2117720a2433c587707df3e6b959", "value": "32 ГБ"}
+{"key": "23b154a79564b157ee399406edada414aad1d2c8e770a6f9e6774b9a5a9f787a", "value": "RX 7900 XT, RX 7900 XT, RX 7900 XT, RX 7900 XT, RX 7900 XT,"}
+{"key": "f38b7c3535901585edb4bdda116bbb48a3ab5b461d1ddda12ae8fa23a88c10f5", "value": "20 ГБ"}
+{"key": "a9591d99d614475988daffff0b1e1a5ced77a421bfee0af74179b456faa0684c", "value": "16 ГБ"}
+{"key": "2a7d6500848104c70d946cb62261eceb3ad86295aeb3922179feb3d916c946f9", "value": "RTX 5060, RX 7600"}
+{"key": "e9e80b40ea3e10a4428b04b3a0b1dd77fd0bfc5ddb6cba80934af7b81f8285e6", "value": "8 ГБ"}
+{"key": "e34ddada741cdeb86c8fb248046f38f938bc3565d73e18405a911e4672e24f1a", "value": "16 ГБ"}
+{"key": "ab6e0aecbf507f3b51625fb7b034d3b6a8ca464d602f7fd3b256210d1aa7ea92", "value": "24 ГБ"}
+{"key": "3919ef4831657eb1eeb9fd1f5126d6d228c7e54eb8932e5df2a3a63c1bda8113", "value": "RTX 4070 Ti, RTX 4070 Ti SUPER"}
+{"key": "516e6e7980519b29d2c0ef75fc18dfb821fa583618b0734e95731c6e994e0d8d", "value": "12 ГБ"}
+{"key": "2ee03c5aaadfbcfba2ca27fbd618e4ed679641aa0915c052d0e652e34df13193", "value": "12 ГБ"}
+{"key": "d2fcccaa7aeac11e4019d7a1f3260bc717a4fe91594b264a5f229f282161f162", "value": "GDDR6X"}
+{"key": "5088e66f1f1c012d4a9e6c444f9e0f81e7451cd4887dc9663767f3e43f5b3a01", "value": "AMD Radeon RX 7600 XT, AMD Radeon RX 7700 XT, AMD Radeon RX 7800 XT, AMD Radeon RX 7900 XT,"}
+{"key": "24bdd51ef08b43abff9453ce56d1d21fb0544b4f85d08a7e5bda399b0c26a06b", "value": "GDDR6"}
+{"key": "4556b4c9f82429fcb3a3c22e8662bdb2096ec37db85e194027141f4cd46681c3", "value": "GDDR7"}
+{"key": "062d00f0bc3152534b0e72a6de9e1504fe3d07a3b5d2ce96da9a54cc774fe3dc", "value": "GDDR6"}
+{"key": "267e3d86f89945ccfe9eb7259612e3779adfa5ddc8e6a81964efae793724ea31", "value": "RTX 5070, RTX 5070 Ti, RTX 5080"}
+{"key": "76ac58c63e7921b5219959b64c7d40e9aed6809dafc2edff48c70b46976f8eaf", "value": "GDDR6X"}
+{"key": "b551462ae97f62ad017038cc8275bcc7177d1a3a62623a39c7ffe4680683e2ec", "value": "GDDR6"}
+{"key": "2ce108d746382b5acbcfafc648f986a2574dc6bb19a87f63da5e73e59860dee6", "value": "GDDR7"}
+{"key": "b5c7bb3e784dd23a530ce76305acccd4f6745f94ceb782611cad473d0ac0c0b1", "value": "AMD Radeon RX 7900 XTX, AMD Radeon RX 7900 XT, AMD Radeon RX 7900 Ti, AMD Radeon RX 7900 SUPER"}
+{"key": "8496cbc635b13a57f071725b7b272327792b13d15985f34f656ceb1ea1404777", "value": "GDDR6"}
+{"key": "c0d814e363714b5800e913258184c50de853061dd0297687593384fdc09b0e95", "value": "Да"}
+{"key": "df432348cc20fec33386d2113672311dcc4048bf819d92bef09305aaff22229f", "value": "Нет данных"}
+{"key": "843ca7a9c22ae116f1ab30a7992bda02591568e1344b73ea0a5243dd1e4dfebc", "value": "Нет"}
+{"key": "9bf53b009b7a5a5634996d891ba92021ba5b25b10a13b92efc0cc9aa2b44602e", "value": "RTX 5050, RTX 5060, RTX 5070"}
+{"key": "010e874aedeed4562ef512e83667459ad3f59e93b16202c9b9e0f777b1f9c2f7", "value": "Да"}
+{"key": "5d644c884242b97a9bcba0936a34f685aa88584477f769162b60c5c0afe6175a", "value": "RTX 7900 XT, RTX 7900 XTX, RTX 7900 SUPER"}
+{"key": "235e28963ae77637655ae9bb06c20dd1734bcef8511ceee570114193a6065676", "value": "16 ГБ"}
+{"key": "56db429c5fd3207f48e22364968a5cb4694bebe0f3560c9853534aac6d42c9da", "value": "RTX 4090, RTX 4080, RTX 5080"}
+{"key": "296c6400e76f6903bff40b2c348200d3f07c732dae664be0966cfa1df58ffa8f", "value": "RX 7900 XTX"}
+{"key": "a5a3e59caa452ac6ec57d07f028a3d641b67813b2eec3c20c47ad85b7329adac", "value": "0"}
+{"key": "dec58b08ce888503e3366c9fe9e663c72b4d0003f1ba7a7ff0b4e054ad6b910b", "value": "0"}
+{"key": "07c82a82fdb45df13b21813a96ca49c0648a9cc793c51e5f0f4630adda36df88", "value": "RTX 5050, RTX 5060"}
+{"key": "fe012516eb310bfb964f4d5a4f368c371cbfce895b09168fdd21817b8c40df99", "value": "0"}
+{"key": "9d2bb5eb7769a458fd0fa87b3e65323521f9bd7bc4417565dac5aae4a53746cf", "value": "0"}
+{"key": "825f38863d59333951c4bfb1127c0aac798fc3a95d0193c95d90c76356a78088", "value": "1"}
+{"key": "b495f76560c561ad9f2c35b036b33b9269757e1ff2046c375993263d6d28fc7a", "value": "0"}
+{"key": "e353eb05449b280c1a9eaa17735d00eac2dbc3efe490184219a09baef2ee5196", "value": "RX 7900 GRE, RX 7900 XT"}
+{"key": "4d863e021ac5975c903d22c5cb8e25cafe24c5f2575338ab5f03568c40d61378", "value": "1"}
+{"key": "798ac6d2f6f6d6e380c828f9ef8a65eef08a62abeb4807e8e64d6f3e7e6fcffd", "value": "Нет данных"}
+{"key": "ef366d55c94d85c03dbb9254b942aaa8c87e0b95d1abed84457e66fbd1a5b77a", "value": "0"}
+{"key": "6e2dd6945fd4eccefa270ad935e952c9062d5bce9abf2218f95edfba0cccf34c", "value": "0"}
+{"key": "3ff62b845e63ed0de4e219e9da554cc8c270e204543520d2315ed9a39bbdb824", "value": "1"}
+{"key": "7ecfc1d54f7ada9930ab617ce94823ead16bd0ad2a64ef93c11c99352d135744", "value": "0"}
+{"key": "429b575932d0c30bea63f1d3c8866e719725e1b38bd74ad985cfd955024fe344", "value": "RX 9070"}
+{"key": "83b97617dd1e0c8c74e192653846a74b6e81c21341ca35b0c08995deb70b03f1", "value": "RTX 5090"}
+{"key": "bcca237dba5319a5ebfb19a9c8d7d8585edb6dfb319a19a60d11fd6ae5fac160", "value": "RTX 5080"}
+{"key": "a96d10cf2fbf6556bed98e3a852150dd4c7a44d7a390ea1e507bb406a18a189b", "value": "RTX 5060, RX 7600"}
+{"key": "c4f83c1f02a35009c5624e27a5a4774ff95f5ef3055cbbacd4826533d3565bb3", "value": "RTX 4070 Ti SUPER"}
+{"key": "e497462cba4c2f1aab10c2a83461d0ddbbcdb5046169c8f65b97bd545d14320c", "value": "RX 7700 XT, RX 7800 XT"}
+{"key": "6bb8c15c5239c9ca40aef83039c3f6ad218cf829d5fd640b72f7ae0e52393e91", "value": "RTX 5080, RTX 5070 Ti"}
+{"key": "3477b59edffe5066fd01a8ed5e5cadbc2fd048ecea214e0ba1d6a21df92360ff", "value": "Radeon RX 7900 XTX, Radeon RX 7900 XT"}
+{"key": "a25e6ddb65b3d5a415a22d1ed72f9058090f1b820a926f9a3f48b1f339529036", "value": "RTX 5050, RTX 5060"}
+{"key": "d588e868e0ad73a85667a79a16e828e1d0b9a32c9cd0ad58dd031a3323449471", "value": "RTX 7900 XTX, RTX 7900 GRE"}
+{"key": "93e5f98e42d592b3b3a06774dfae55794923027cb3bb2cf5832933f866c030d4", "value": "NVIDIA GeForce RTX 4090, NVIDIA GeForce RTX 4080"}
+{"key": "4f61d2ae81ab3e447ba4c2e196caf3aabae5ccdae5b4c8b4c2967915de4a1f5c", "value": "0"}
+{"key": "f6db41fb523819dd4d2464cbc8510a9e9befa06f7b446c5f6d731e63783a8e60", "value": "0"}
+{"key": "38f83ede875465fd3634f74e8214ad870f29715f19a86fc665384cf21d4f45f6", "value": "0"}
+{"key": "a3fce762414ee5499ccb3939dac6b7ba8310b86faf6d65e1edbf8068fa4d0638", "value": "1"}
+{"key": "e1dedd757d09ff793362299a2610870b23a2a1d4e3d43770c17c40317242db0c", "value": "0"}
+{"key": "13bea7810799c60eea2f18d995d6461e350454bac8033e84b24d875ba841bbc0", "value": "355 Вт"}
+{"key": "b9066873d3d94d4fa830d82ec94ef8e698c11c1fb46324e0257818f5f52d9a87", "value": "RTX 4090"}
+{"key": "4934615a6d5148a65cd04b6f0d25960314014e9ff4ea1493bc269f2e2d744692", "value": "NVIDIA GeForce RTX 5070, NVIDIA GeForce RTX 4090"}
+{"key": "b610cd39f3049d807fdbfb2b5e8fccd5081aaeb84a9ffdf853b74497f0df7a70", "value": "Radeon RX 7600 XT"}
+{"key": "5b19ce497ec7d0bd81f409717640922cce71e8dceb98342009acc976892c5ad6", "value": "GeForce RTX 5080"}
+{"key": "f21123abbe7f7ff46c4e74a155af77d15937edbb684dc3a20fae31e925e9e387", "value": "Radeon RX 7900 XT, Radeon RX 7900 XTX"}
+{"key": "1d397d385c426c617de99ccee2853c26ea90102842e91d020a0afd7b79025478", "value": "1"}
+{"key": "32b6cddac2d788e4270ee43a783674e1d0f660d7142cb67586ee866aefd4ebf8", "value": "1"}
+{"key": "fb9e1b9f32831e89c4810cc90384d7c70901296f233576a9f37055624ed21d5f", "value": "1"}
